@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>flow × KJ Village</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22cc%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%2F%3E%3C%2FclipPath%3E%3ClinearGradient%20id%3D%22fg%22%20x1%3D%220%22%20y1%3D%2211%22%20x2%3D%22140%22%20y2%3D%2211%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220.06%22%20stop-color%3D%22%23F3EDDF%22%20stop-opacity%3D%220%22%2F%3E%3Cstop%20offset%3D%220.25%22%20stop-color%3D%22%23F3EDDF%22%2F%3E%3Cstop%20offset%3D%220.75%22%20stop-color%3D%22%23F3EDDF%22%2F%3E%3Cstop%20offset%3D%220.94%22%20stop-color%3D%22%23F3EDDF%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%20fill%3D%22%232A2118%22%2F%3E%3Cg%20clip-path%3D%22url(%23cc)%22%3E%3Cg%20transform%3D%22translate(-29.3%2C22.1)%20scale(0.9)%22%3E%3Cpath%20d%3D%22M1.57094%2018.8888C0.694589%2018.8888%20-0.0141517%2019.5988%200.000214616%2020.4696C0.014581%2021.3405%200.756843%2021.9936%201.62361%2021.9936H36.7925C41.61%2021.9368%2044.2103%2019.1965%2044.9765%2015.3392C44.9765%2015.3297%2044.9765%2015.325%2044.9765%2015.3155L45.7667%2011.0086H47.3613C47.8067%2010.9944%2048.2329%2010.8288%2048.5729%2010.5448C48.9129%2010.2608%2049.1428%209.86801%2049.2337%209.43732C49.2816%209.24327%2049.2816%209.04449%2049.2337%208.85518C49.1906%208.66113%2049.0997%208.48602%2048.9704%208.32983C48.8411%208.17838%2048.683%208.05532%2048.5011%207.97487C48.3191%207.89441%2048.1228%207.85655%2047.9216%207.86128H46.327L46.4227%207.33593L46.6095%206.28997C46.7867%205.42386%2047.2512%204.64293%2047.9312%204.07499C48.6112%203.50705%2049.4636%203.17575%2050.3591%203.14735C50.7566%203.13315%2051.1541%203.20888%2051.518%203.3698C51.8819%203.53071%2052.2028%203.77209%2052.4566%204.07499C52.7104%204.37789%2052.8924%204.73759%2052.9834%205.12095C53.0744%205.50431%2053.0744%205.90187%2052.9834%206.28524L51.2977%2015.7131C50.68%2019.187%2053.0265%2021.9983%2056.5462%2021.9983C57.5615%2021.9747%2058.5671%2021.7522%2059.4961%2021.3452C60.4251%2020.9382%2061.2632%2020.3513%2061.9623%2019.6177C62.5274%2020.3797%2063.2745%2020.995%2064.1365%2021.4067C64.9984%2021.8232%2065.9466%2022.022%2066.9044%2021.9936C70.8647%2021.9936%2074.6383%2018.8273%2075.3374%2014.9227C75.7397%2012.6699%2075.0262%2010.6631%2073.5991%209.37106C73.9535%208.91197%2074.4036%208.53808%2074.9256%208.27304C75.4428%208.008%2076.0174%207.86601%2076.6017%207.84708C76.9991%207.83288%2077.3966%207.90861%2077.7606%208.06952C78.1245%208.23044%2078.4454%208.47182%2078.6992%208.77945C78.953%209.08236%2079.1349%209.44205%2079.2259%209.82541C79.3169%2010.2088%2079.3169%2010.6111%2079.2259%2010.9944L78.2346%2016.5271C77.7079%2019.5514%2079.7623%2021.9983%2082.8319%2021.9983C84.4122%2021.9699%2085.9302%2021.3831%2087.1083%2020.3466C87.5584%2020.8814%2088.1187%2021.3073%2088.7604%2021.5913C89.3973%2021.8753%2090.0965%2022.0173%2090.7956%2021.9983C93.87%2021.9983%2096.7912%2019.5562%2097.3467%2016.5271L97.5718%2015.2729C97.5718%2015.2729%2097.5766%2015.2445%2097.5814%2015.2303L98.1752%2012.0073C98.6588%209.6077%20100.713%207.85654%20103.256%207.85654H138.502C139.368%207.85181%20140.111%207.20341%20140.125%206.34676C140.139%205.47592%20139.431%204.76599%20138.554%204.76599H103.27C99.2718%204.79439%2095.8526%207.56311%2095.0864%2011.4204C95.0864%2011.4299%2095.0864%2011.4346%2095.0864%2011.4441L94.4926%2014.6813C94.4926%2014.6813%2094.4926%2014.6813%2094.4926%2014.6861L94.3729%2015.3392L94.1622%2016.5319C94.0233%2017.1755%2093.6737%2017.753%2093.1661%2018.1742C92.6585%2018.5954%2092.0216%2018.8368%2091.3559%2018.8604C91.059%2018.8699%2090.7669%2018.8131%2090.4939%2018.6948C90.221%2018.5765%2089.9815%2018.3966%2089.7948%2018.1742C89.6032%2017.9517%2089.4691%2017.6867%2089.3973%2017.4027C89.3255%2017.1187%2089.3207%2016.8206%2089.3829%2016.5366L90.652%209.43259C90.6999%209.23854%2090.6999%209.03976%2090.652%208.85045C90.6089%208.6564%2090.5179%208.48128%2090.3886%208.3251C90.2641%208.17365%2090.1013%208.05059%2089.9193%207.97013C89.7373%207.88967%2089.5362%207.85181%2089.3398%207.85654C88.8945%207.87074%2088.4683%208.03639%2088.1283%208.32036C87.7883%208.60434%2087.5536%208.99716%2087.4674%209.42785L86.1984%2016.5319C86.0595%2017.1755%2085.7099%2017.753%2085.2023%2018.1742C84.6947%2018.5954%2084.0578%2018.8368%2083.397%2018.8604C83.1001%2018.8699%2082.8079%2018.8131%2082.535%2018.6948C82.262%2018.5765%2082.0226%2018.3966%2081.8358%2018.1742C81.6443%2017.9517%2081.5102%2017.6867%2081.4383%2017.4027C81.3665%2017.1187%2081.3617%2016.8206%2081.424%2016.5366L82.4153%2011.0039C83.033%207.52998%2080.6817%204.71866%2077.1667%204.71866C74.7388%204.71866%2072.3875%206.05806%2070.9605%208.02693C70.4576%207.91334%2069.9453%207.85654%2069.4329%207.85654C65.4725%207.85654%2061.699%2011.0276%2060.9998%2014.9322L60.8609%2015.7178C60.6837%2016.5839%2060.2192%2017.3649%2059.5392%2017.9328C58.8592%2018.5055%2058.002%2018.832%2057.1113%2018.8604C55.3538%2018.8604%2054.238%2017.4642%2054.487%2015.7131L56.1727%206.28524C56.7952%202.81132%2054.4487%200%2050.929%200C47.4092%200%2044.0523%202.81132%2043.4345%206.28524L43.152%207.85654H41.5573C41.112%207.87074%2040.6858%208.03639%2040.3458%208.32036C40.0058%208.60434%2039.7711%208.99716%2039.6849%209.42785C39.6418%209.6219%2039.6418%209.82068%2039.6849%2010.01C39.7328%2010.204%2039.819%2010.3792%2039.9483%2010.5306C40.0776%2010.6821%2040.2356%2010.8051%2040.4176%2010.8856C40.5996%2010.966%2040.7959%2011.0039%2040.997%2010.9992H42.5869C42.5869%2010.9992%2042.1942%2013.2851%2041.9883%2014.2838C41.8925%2014.7571%2041.7824%2015.3392%2041.5908%2015.7841C41.3322%2016.3804%2040.997%2016.9294%2040.5613%2017.4075C39.3066%2018.761%2036.6823%2018.8557%2034.6088%2018.8746H1.57094V18.8888ZM72.1433%2014.9416C71.923%2016.0207%2071.3388%2016.9957%2070.4912%2017.7104C69.6388%2018.425%2068.5709%2018.832%2067.4599%2018.8699C65.2618%2018.8699%2063.7917%2017.1093%2064.1796%2014.9416C64.3998%2013.8625%2064.9841%2012.8876%2065.8317%2012.1729C66.6841%2011.4583%2067.752%2011.0512%2068.863%2011.0134C71.061%2011.0134%2072.5312%2012.774%2072.1433%2014.9416Z%22%20fill%3D%22url(%23fg)%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Roughwell';src:url(media/Roughwell.otf) format('opentype');font-display:swap}
+:root{--esp:#2A2118;--moon:#F3EDDF;--mid:#3D3D3D;--gold:#E89700;--ocean:#7DADBB;--olive:#767317;--grey:#6B6B6B;--hair:#E6E5E2;--band:#F7F3EA;--cream:#F8F2E4;--hero:#FBF4E4;
+--soft:#DCD3C2;--muted:#8A7D6A;--disp:'Roughwell','Poppins',system-ui,sans-serif;--body:'Poppins',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--esp)}
+body{font-family:var(--body);font-weight:300;color:var(--esp);background:var(--esp);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+.card{position:relative;min-height:100vh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:120px 8vw 100px;overflow:hidden}
+.dark{background:var(--esp);color:var(--moon)}
+.light{background:var(--moon);color:var(--esp)}
+.cream{background:var(--cream);color:var(--esp)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.mask{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(42,33,24,.78),rgba(42,33,24,.5) 45%,rgba(42,33,24,.86))}
+.mask.side{background:linear-gradient(90deg,rgba(42,33,24,.9),rgba(42,33,24,.62) 50%,rgba(42,33,24,.15))}
+.z{position:relative;z-index:2}
+.wrap{max-width:1240px;width:100%;margin:0 auto}
+
+video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.vcap{position:absolute;right:3.2vw;bottom:26px;z-index:3;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:rgba(243,237,223,.7)}
+.amen{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:34px;font-family:var(--disp);text-transform:uppercase;font-size:clamp(26px,3.3vw,48px);line-height:1.1;color:var(--moon)}
+.stage{position:absolute;inset:0;z-index:0}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 1.1s ease,transform 7s ease}
+.stage img.on{opacity:1;transform:scale(1)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:76vh}
+.mosaic figure{position:relative;overflow:hidden;border-radius:4px;min-height:0}
+.mosaic .tall{grid-row:1/3}
+.mosaic video,.mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaic figcaption{position:absolute;left:12px;bottom:10px;right:12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--moon);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+video.m.wide{width:100%;height:62vh;object-fit:cover;border-radius:4px;display:block}
+@media(max-width:900px){.mosaic{height:auto;grid-template-rows:auto}.mosaic figure{height:260px}.mosaic .tall{grid-row:auto;height:420px}}
+.vs{display:flex;align-items:flex-end;gap:5vw;margin-top:40px;flex-wrap:wrap}
+.vn{font-family:var(--disp);font-size:clamp(80px,11vw,170px);line-height:.85}
+.vl{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);max-width:300px;margin-top:14px;line-height:1.5}
+.vsx{font-family:var(--disp);font-size:40px;color:var(--muted);padding-bottom:40px}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 3.2vw;background:linear-gradient(180deg,rgba(42,33,24,.85),rgba(42,33,24,0));transition:background .3s}
+header.solid{background:rgba(42,33,24,.96)}
+header .logo svg{height:17px;width:auto;display:block}
+header .mid{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--soft);font-weight:400}
+header .conf{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:400}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--gold);z-index:60;width:0}
+nav.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:12px}
+nav.dots a{width:7px;height:7px;border-radius:50%;background:rgba(220,211,194,.35);display:block;transition:all .25s}
+nav.dots a.on{background:var(--gold);transform:scale(1.4)}
+nav.dots a:hover::after{content:attr(data-t);position:absolute;right:20px;margin-top:-6px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--moon);background:rgba(42,33,24,.9);padding:4px 10px;border-radius:999px;white-space:nowrap}
+
+/* type */
+.kick{font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;color:var(--muted);margin-bottom:26px}
+.kick b{font-weight:500;color:var(--gold)}
+.dark .kick{color:var(--soft)}
+h1,h2,h3{font-family:var(--disp);font-weight:normal;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+h1{font-size:clamp(56px,10vw,150px)}
+h2{font-size:clamp(36px,4.4vw,70px)}
+h3{font-size:clamp(24px,2.4vw,34px);line-height:1.05}
+.g{color:var(--gold)}
+.lede{font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:640px;margin-top:28px}
+.dark .lede{color:var(--soft)}
+.light .lede,.cream .lede{color:var(--mid)}
+p.small{font-size:14px;line-height:1.6;color:var(--grey)}
+.dark p.small{color:var(--muted)}
+.cap{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.tag{display:inline-block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid rgba(220,211,194,.4);color:var(--moon);background:rgba(42,33,24,.45);backdrop-filter:blur(6px)}
+.tag.gold{border-color:var(--gold);color:var(--gold)}
+.ph{background:linear-gradient(transparent 30%,rgba(232,151,0,.28) 30%,rgba(232,151,0,.28) 90%,transparent 90%)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,.61,.36,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+
+/* hero */
+#hero{justify-content:flex-end;padding-bottom:12vh}
+#hero .lock{display:flex;align-items:center;gap:26px;margin-bottom:26px}
+#hero .lock svg{height:44px;width:auto}
+#hero .x{font-family:var(--disp);font-size:44px;color:var(--gold)}
+.down{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,237,223,.45);display:grid;place-items:center;color:var(--moon);text-decoration:none;font-size:16px;animation:bob 2.4s infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+button.down{background:rgba(42,33,24,.25);cursor:pointer;font:inherit;font-size:16px;backdrop-filter:blur(4px)}
+.light button.down,.cream button.down{border-color:rgba(42,33,24,.4);color:var(--esp);background:rgba(243,237,223,.6)}
+button.down:hover{border-color:var(--gold);color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.down{animation:none}}
+
+/* equation */
+.eq{display:grid;grid-template-columns:auto 1fr;gap:6px 36px;align-items:baseline;margin-top:10px}
+.eq .n{font-family:var(--disp);font-size:clamp(54px,7vw,104px);line-height:1;text-align:right}
+.eq .l{font-size:15px;color:var(--mid);max-width:260px}
+.eq .rule{grid-column:1/3;height:1px;background:var(--esp);opacity:.5;margin:8px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
+@media(max-width:900px){.two{grid-template-columns:1fr;gap:48px}}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:360px 1fr;gap:56px;margin-top:44px;align-items:start}
+@media(max-width:1000px){.calc{grid-template-columns:1fr}}
+.ctl{display:flex;flex-direction:column;gap:26px}
+.ctl label{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+.ctl label span{color:var(--gold);letter-spacing:.05em;font-weight:400}
+input[type=range]{-webkit-appearance:none;width:100%;height:2px;background:rgba(220,211,194,.3);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--gold);cursor:pointer;border:3px solid var(--esp);box-shadow:0 0 0 1px var(--gold)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--gold);cursor:pointer;border:2px solid var(--esp)}
+.seg{display:flex;gap:8px}
+.seg button{font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid rgba(220,211,194,.35);background:transparent;color:var(--soft);cursor:pointer}
+.seg button.on{background:var(--gold);border-color:var(--gold);color:var(--esp)}
+.verdict{font-family:var(--disp);text-transform:uppercase;font-size:clamp(26px,2.6vw,38px);line-height:1.08;margin-bottom:18px}
+.legend{display:flex;gap:24px;font-size:12px;color:var(--soft);margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:18px;height:2px;vertical-align:middle;margin-right:8px}
+svg text{font-family:var(--body)}
+
+/* facts */
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:36px 40px;margin-top:44px}
+.facts .n{font-family:var(--disp);font-size:clamp(44px,4.6vw,68px);line-height:1}
+.facts .l{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);margin-top:8px}
+.photo{width:100%;height:76vh;object-fit:cover;border-radius:4px}
+
+/* map */
+#map{height:56vh;width:100%;border-radius:4px;background:#e9e3d6}
+.leaflet-tooltip.pin{background:var(--esp);color:var(--moon);border:0;font-family:var(--body);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;border-radius:999px;box-shadow:none}
+.leaflet-tooltip.pin::before{display:none}
+.strip{width:100%;height:30vh;object-fit:cover;margin-top:28px;border-radius:4px}
+
+/* gallery rail */
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 22px;margin-top:44px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.rail figure{flex:0 0 auto;width:min(420px,78vw);scroll-snap-align:start;cursor:zoom-in}
+.rail img{width:100%;height:300px;object-fit:cover;border-radius:4px;transition:transform .5s}
+.rail figure:hover img{transform:scale(1.02)}
+.rail figcaption{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+
+/* before / after */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 22px}
+.tabs button{font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:10px 18px;border-radius:999px;border:1px solid rgba(220,211,194,.35);background:transparent;color:var(--soft);cursor:pointer}
+.tabs button.on{background:var(--moon);color:var(--esp);border-color:var(--moon)}
+.ba{position:relative;width:100%;aspect-ratio:16/9;max-height:70vh;overflow:hidden;border-radius:4px;user-select:none;cursor:ew-resize;background:#000}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--moon);z-index:3}
+.ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--moon);z-index:4;display:grid;place-items:center;color:var(--esp);font-size:15px;letter-spacing:-2px}
+.ba .lt{position:absolute;top:18px;left:18px;z-index:3}.ba .rt{position:absolute;top:18px;right:18px;z-index:3}
+.banote{display:flex;justify-content:space-between;gap:24px;margin-top:18px;align-items:baseline;flex-wrap:wrap}
+.banote p{font-size:16px;color:var(--soft);max-width:760px;line-height:1.6}
+
+/* residences */
+.res{display:grid;grid-template-columns:1.7fr 1fr;gap:18px;margin-top:40px}
+.res img{width:100%;height:58vh;object-fit:cover;border-radius:4px}
+
+/* practices */
+.prac{display:grid;grid-template-columns:1fr 1fr;gap:34px 48px;margin-top:40px}
+.prac h3{font-size:22px;margin-bottom:8px}
+.prac p{font-size:15px;line-height:1.55;color:var(--mid)}
+
+/* entries */
+.entries{display:flex;flex-direction:column;gap:0;margin-top:10px}
+.entry{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:26px 0;border-top:1px solid rgba(220,211,194,.18)}
+.light .entry,.cream .entry{border-top-color:#D8CDB6}
+.entry h3{font-size:26px}
+.entry p{font-size:15.5px;line-height:1.6}
+.dark .entry p{color:var(--soft)}
+.light .entry p,.cream .entry p{color:var(--mid)}
+.entry .meta{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-top:6px}
+
+/* tables */
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px;margin-top:34px}
+th{font-weight:500;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);text-align:left;padding:12px 14px;background:var(--band);border-bottom:1px solid var(--hair)}
+td{padding:13px 14px;border-bottom:1px solid #E3DACA;font-weight:400;color:var(--mid)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tr.hl td{background:var(--hero)}
+tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+tr.sub td{background:var(--band);color:var(--esp)}
+tbody tr:hover td{background:#F8F2E4}
+.minibar{display:inline-block;height:6px;border-radius:3px;vertical-align:middle;margin-left:10px}
+
+/* chart */
+.chartwrap{position:relative;margin-top:30px}
+.tip{position:absolute;pointer-events:none;background:rgba(42,33,24,.95);color:var(--moon);font-size:12px;line-height:1.5;padding:10px 14px;border-radius:8px;opacity:0;transition:opacity .15s;white-space:nowrap;z-index:5}
+.tog{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);cursor:pointer;margin-top:16px}
+.tog input{accent-color:var(--gold)}
+
+/* big number */
+.mega{font-family:var(--disp);font-size:clamp(160px,26vw,380px);line-height:.8}
+.mega small{font-family:var(--body);font-size:clamp(14px,1.2vw,18px);letter-spacing:.2em;display:block;margin-top:24px;color:var(--grey)}
+
+/* timeline */
+.tl{position:relative;margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.tl::before{content:'';position:absolute;left:0;right:0;top:9px;height:1px;background:rgba(42,33,24,.35)}
+.tl .m{position:relative;padding-top:38px}
+.tl .m::before{content:'';position:absolute;top:4px;left:0;width:11px;height:11px;transform:rotate(45deg);background:var(--moon);border:1px solid var(--esp)}
+.tl .m.k::before{background:var(--gold);border-color:var(--gold)}
+.tl .d{font-family:var(--disp);font-size:26px;text-transform:uppercase}
+.tl .t{font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:10px 0 8px;color:var(--esp);font-weight:400}
+.tl p{font-size:14px;line-height:1.55;color:var(--mid)}
+@media(max-width:900px){.tl{grid-template-columns:1fr 1fr}.tl::before{display:none}}
+
+/* closing */
+.you{font-family:var(--disp);text-transform:uppercase;font-size:clamp(26px,3.4vw,50px);line-height:1.12}
+.you .dim{color:var(--soft)}
+.you .lg svg{height:.82em;width:auto;display:inline-block;vertical-align:-.05em;margin:0 .15em}
+.steps{display:flex;gap:44px;margin-top:56px;flex-wrap:wrap}
+.steps div{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.steps b{display:block;font-family:var(--disp);font-weight:normal;font-size:26px;color:var(--moon);letter-spacing:.02em;margin-bottom:6px}
+
+/* sources */
+.srcbtn{font:inherit;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid rgba(138,125,106,.5);background:transparent;color:var(--grey);cursor:pointer;margin-top:26px}
+.dark .srcbtn{color:var(--muted)}
+.srcbtn.on,.srcbtn:hover{color:var(--gold);border-color:var(--gold)}
+.sources{display:none;font-size:12.5px;line-height:1.65;color:var(--grey);max-width:900px;margin-top:12px}
+.dark .sources{color:var(--muted)}
+.sources.open{display:block}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(42,33,24,.95);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column}
+#lb.open{display:flex}
+#lb img{max-width:92vw;max-height:84vh;border-radius:4px}
+#lb p{color:var(--soft);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-top:16px}
+#lb button{position:absolute;background:rgba(243,237,223,.08);border:1px solid rgba(243,237,223,.25);color:var(--moon);width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:18px}
+#lb .pv{left:3vw;top:50%}#lb .nx{right:3vw;top:50%}#lb .cl{right:3vw;top:3vh}
+
+footer{background:var(--moon);color:var(--grey);font-size:11px;letter-spacing:.06em;line-height:1.7;padding:30px 8vw;text-align:center}
+@media(max-width:700px){header .mid{display:none}nav.dots{display:none}.card{padding:110px 6vw 80px}.entry{grid-template-columns:1fr;gap:8px}.prac{grid-template-columns:1fr}.res{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
+
+.meta3{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--soft)}
+.meta3 .gold{color:var(--gold)}
+.stats{display:flex;flex-direction:column;border-top:1px solid #D8CDB6}
+.stats>div{padding:22px 0;border-bottom:1px solid #D8CDB6}
+.dark .stats>div{border-bottom-color:rgba(220,211,194,.2)}
+.stats .n{font-family:var(--disp);font-size:clamp(46px,5vw,76px);line-height:1}
+.stats .n small,.bign small{font-family:var(--body);font-size:.3em;letter-spacing:.08em;margin:0 .15em;vertical-align:.4em}
+.stats .l,.l2{font-size:15px;color:var(--grey);margin-top:8px;line-height:1.5}
+.dark .stats .l{color:var(--soft)}
+.note{font-size:13px;font-style:italic;color:var(--grey);margin-top:18px;line-height:1.6}
+.dark .note{color:var(--muted)}
+.sub{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-weight:500}
+.light .sub,.cream .sub{color:var(--goldd,#8A5A00)}
+.bawrap{display:grid;grid-template-columns:.85fr 1.35fr;gap:5vw;align-items:center}
+.bawrap .ba{max-height:none}
+.bawrap .tabs{margin:0 0 14px}
+.incgrid{display:grid;grid-template-columns:.8fr 1.6fr;gap:5vw;margin-top:34px;align-items:start}
+.bign{font-family:var(--disp);font-size:clamp(60px,7vw,110px);line-height:1}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:4vw;margin-top:34px}
+.dark table th{background:rgba(243,237,223,.08);color:var(--soft);border-bottom-color:rgba(220,211,194,.2)}
+.dark table td{color:var(--moon);border-bottom-color:rgba(220,211,194,.15)}
+.dark tbody tr:hover td{background:rgba(243,237,223,.05)}
+.dark tr.hl td{background:rgba(232,151,0,.14)}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:40px}
+.roles h3{font-size:30px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #D8CDB6}
+.roles ul{list-style:none}
+.roles li{font-size:16px;line-height:1.55;color:var(--mid);padding:10px 0 10px 22px;position:relative;border-bottom:1px solid #EAE2D2}
+.roles li::before{content:'';position:absolute;left:0;top:19px;width:10px;height:2px;background:var(--gold)}
+.tw{overflow-x:auto}
+nav.dots{gap:8px}
+nav.dots a{width:6px;height:6px}
+.steps b{color:var(--gold)}
+@media(max-width:1000px){.bawrap,.incgrid,.cmp,.roles{grid-template-columns:1fr}}
+
+.cshead{display:flex;align-items:baseline;gap:28px;flex-wrap:wrap}
+.cssub{font-family:var(--disp);text-transform:uppercase;font-size:clamp(20px,2vw,30px);color:var(--grey)}
+.dark .cssub{color:var(--soft)}
+.csi .csm{border-color:rgba(243,237,223,.3)}.csi .csm .l{color:var(--soft)}.csi .cssub{color:var(--soft)}
+.csm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin-top:26px;border-top:1px solid #D8CDB6;border-bottom:1px solid #D8CDB6;padding:18px 0}
+.dark .csm{border-color:rgba(220,211,194,.2)}
+.csm .n{font-family:var(--disp);font-size:clamp(44px,4.6vw,72px);line-height:1}
+.csm .l{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);margin-top:8px}
+.dark .csm .l{color:var(--soft)}
+.csbody{display:grid;grid-template-columns:1.05fr 1fr;gap:4.5vw;margin-top:26px;align-items:start}
+.quote{margin-top:30px;padding:28px 34px;background:#FBF7EE;border-left:3px solid var(--gold);border-radius:4px}
+.dark .quote{background:rgba(243,237,223,.06)}
+.dark .quote blockquote{color:var(--moon)}
+.dark .quote figcaption{color:var(--soft)}
+.quote .stars{color:var(--gold);letter-spacing:.2em;font-size:16px}
+.quote blockquote{font-size:clamp(16px,1.2vw,18px);line-height:1.65;color:var(--esp);font-style:italic;margin-top:10px}
+.quote figcaption{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-top:14px}
+.csrows.wide>div{grid-template-columns:280px 1fr}
+.csrows>div{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:11px 0;border-bottom:1px solid #E3DACA}
+.dark .csrows>div{border-bottom-color:rgba(220,211,194,.15)}
+.csrows b{font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--esp);padding-top:2px}
+.dark .csrows b{color:var(--moon)}
+.csrows p{font-size:15px;line-height:1.55;color:var(--mid)}
+.dark .csrows p{color:var(--soft)}
+.csrows .rel b{color:#8A5A00}.dark .csrows .rel b{color:var(--gold)}
+.csrows .rel p{color:var(--esp)}.dark .csrows .rel p{color:var(--moon)}
+.sisters{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sis{background:#FBF7EE;border:1px solid #E3DACA;border-radius:6px;padding:24px}
+.sis.dk{background:var(--esp);border-color:var(--esp);color:var(--moon)}
+.sis .st{font-family:var(--disp);text-transform:uppercase;font-size:28px}
+.sis .sl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);margin:6px 0 22px}
+.sis.dk .sl{color:var(--soft)}
+.sis .sv{margin-top:16px}
+.sis .sv span{font-family:var(--disp);font-size:52px;line-height:1;display:block}
+.sis .sv small{font-size:13px;color:var(--grey)}
+.sis.dk .sv small{color:var(--soft)}
+.sbar{height:6px;border-radius:3px;background:rgba(42,33,24,.12);margin-top:10px;overflow:hidden}
+.sis.dk .sbar{background:rgba(243,237,223,.15)}
+.sbar i{display:block;height:100%;background:var(--gold);border-radius:3px}
+.olpair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.olpair img,.olpair video{width:100%;height:26vh;object-fit:cover;border-radius:4px;display:block}
+.rp .row{display:grid;grid-template-columns:110px 1fr 60px;gap:14px;align-items:center;margin-top:12px;font-size:14px;color:var(--soft)}
+.rp .bar{height:14px;border-radius:2px;background:rgba(243,237,223,.2)}
+.rp .bar i{display:block;height:100%;border-radius:2px;background:var(--soft);width:0;transition:width 1.2s cubic-bezier(.22,.61,.36,1)}
+.rp .row.top .bar i{background:var(--gold)}
+.rp .row.top{color:var(--moon)}
+.rp .v{font-family:var(--disp);font-size:22px;text-align:right}
+.sumt td:first-child{color:var(--grey);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.sumt th.r{font-family:var(--disp);font-size:22px;letter-spacing:.02em;color:var(--esp);text-transform:uppercase}
+.sumt thead tr:first-child th{border-bottom:0;padding-bottom:6px}
+.sumt tr.hl td:first-child{box-shadow:none}
+.badge{display:inline-block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:999px;font-weight:500}
+.badge.ok{background:rgba(118,115,23,.14);color:#5C5A12}
+.badge.up{background:rgba(232,151,0,.18);color:#8A5A00}
+.sumt tr.stat th{font-family:var(--body);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);padding-top:0;font-weight:400}
+.sumt tr.stat th.gold{color:#8A5A00}
+.sumt td.r{font-size:17px;color:var(--esp)}
+.props{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin-top:34px}
+.props>div{border-top:2px solid var(--gold);padding-top:16px}
+.props .pn{font-family:var(--disp);text-transform:uppercase;font-size:28px}
+.props p{font-size:17px;line-height:1.5;color:var(--mid);margin-top:6px}
+@media(max-width:1000px){.csbody,.sisters,.olpair{grid-template-columns:1fr}.csrows>div{grid-template-columns:1fr;gap:4px}.props,.csm{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="hdr"><div class="logo"><svg width="141" height="22" viewBox="0 0 141 22" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.57094 18.8888C0.694589 18.8888 -0.0141517 19.5988 0.000214616 20.4696C0.014581 21.3405 0.756843 21.9936 1.62361 21.9936H36.7925C41.61 21.9368 44.2103 19.1965 44.9765 15.3392C44.9765 15.3297 44.9765 15.325 44.9765 15.3155L45.7667 11.0086H47.3613C47.8067 10.9944 48.2329 10.8288 48.5729 10.5448C48.9129 10.2608 49.1428 9.86801 49.2337 9.43732C49.2816 9.24327 49.2816 9.04449 49.2337 8.85518C49.1906 8.66113 49.0997 8.48602 48.9704 8.32983C48.8411 8.17838 48.683 8.05532 48.5011 7.97487C48.3191 7.89441 48.1228 7.85655 47.9216 7.86128H46.327L46.4227 7.33593L46.6095 6.28997C46.7867 5.42386 47.2512 4.64293 47.9312 4.07499C48.6112 3.50705 49.4636 3.17575 50.3591 3.14735C50.7566 3.13315 51.1541 3.20888 51.518 3.3698C51.8819 3.53071 52.2028 3.77209 52.4566 4.07499C52.7104 4.37789 52.8924 4.73759 52.9834 5.12095C53.0744 5.50431 53.0744 5.90187 52.9834 6.28524L51.2977 15.7131C50.68 19.187 53.0265 21.9983 56.5462 21.9983C57.5615 21.9747 58.5671 21.7522 59.4961 21.3452C60.4251 20.9382 61.2632 20.3513 61.9623 19.6177C62.5274 20.3797 63.2745 20.995 64.1365 21.4067C64.9984 21.8232 65.9466 22.022 66.9044 21.9936C70.8647 21.9936 74.6383 18.8273 75.3374 14.9227C75.7397 12.6699 75.0262 10.6631 73.5991 9.37106C73.9535 8.91197 74.4036 8.53808 74.9256 8.27304C75.4428 8.008 76.0174 7.86601 76.6017 7.84708C76.9991 7.83288 77.3966 7.90861 77.7606 8.06952C78.1245 8.23044 78.4454 8.47182 78.6992 8.77945C78.953 9.08236 79.1349 9.44205 79.2259 9.82541C79.3169 10.2088 79.3169 10.6111 79.2259 10.9944L78.2346 16.5271C77.7079 19.5514 79.7623 21.9983 82.8319 21.9983C84.4122 21.9699 85.9302 21.3831 87.1083 20.3466C87.5584 20.8814 88.1187 21.3073 88.7604 21.5913C89.3973 21.8753 90.0965 22.0173 90.7956 21.9983C93.87 21.9983 96.7912 19.5562 97.3467 16.5271L97.5718 15.2729C97.5718 15.2729 97.5766 15.2445 97.5814 15.2303L98.1752 12.0073C98.6588 9.6077 100.713 7.85654 103.256 7.85654H138.502C139.368 7.85181 140.111 7.20341 140.125 6.34676C140.139 5.47592 139.431 4.76599 138.554 4.76599H103.27C99.2718 4.79439 95.8526 7.56311 95.0864 11.4204C95.0864 11.4299 95.0864 11.4346 95.0864 11.4441L94.4926 14.6813C94.4926 14.6813 94.4926 14.6813 94.4926 14.6861L94.3729 15.3392L94.1622 16.5319C94.0233 17.1755 93.6737 17.753 93.1661 18.1742C92.6585 18.5954 92.0216 18.8368 91.3559 18.8604C91.059 18.8699 90.7669 18.8131 90.4939 18.6948C90.221 18.5765 89.9815 18.3966 89.7948 18.1742C89.6032 17.9517 89.4691 17.6867 89.3973 17.4027C89.3255 17.1187 89.3207 16.8206 89.3829 16.5366L90.652 9.43259C90.6999 9.23854 90.6999 9.03976 90.652 8.85045C90.6089 8.6564 90.5179 8.48128 90.3886 8.3251C90.2641 8.17365 90.1013 8.05059 89.9193 7.97013C89.7373 7.88967 89.5362 7.85181 89.3398 7.85654C88.8945 7.87074 88.4683 8.03639 88.1283 8.32036C87.7883 8.60434 87.5536 8.99716 87.4674 9.42785L86.1984 16.5319C86.0595 17.1755 85.7099 17.753 85.2023 18.1742C84.6947 18.5954 84.0578 18.8368 83.397 18.8604C83.1001 18.8699 82.8079 18.8131 82.535 18.6948C82.262 18.5765 82.0226 18.3966 81.8358 18.1742C81.6443 17.9517 81.5102 17.6867 81.4383 17.4027C81.3665 17.1187 81.3617 16.8206 81.424 16.5366L82.4153 11.0039C83.033 7.52998 80.6817 4.71866 77.1667 4.71866C74.7388 4.71866 72.3875 6.05806 70.9605 8.02693C70.4576 7.91334 69.9453 7.85654 69.4329 7.85654C65.4725 7.85654 61.699 11.0276 60.9998 14.9322L60.8609 15.7178C60.6837 16.5839 60.2192 17.3649 59.5392 17.9328C58.8592 18.5055 58.002 18.832 57.1113 18.8604C55.3538 18.8604 54.238 17.4642 54.487 15.7131L56.1727 6.28524C56.7952 2.81132 54.4487 0 50.929 0C47.4092 0 44.0523 2.81132 43.4345 6.28524L43.152 7.85654H41.5573C41.112 7.87074 40.6858 8.03639 40.3458 8.32036C40.0058 8.60434 39.7711 8.99716 39.6849 9.42785C39.6418 9.6219 39.6418 9.82068 39.6849 10.01C39.7328 10.204 39.819 10.3792 39.9483 10.5306C40.0776 10.6821 40.2356 10.8051 40.4176 10.8856C40.5996 10.966 40.7959 11.0039 40.997 10.9992H42.5869C42.5869 10.9992 42.1942 13.2851 41.9883 14.2838C41.8925 14.7571 41.7824 15.3392 41.5908 15.7841C41.3322 16.3804 40.997 16.9294 40.5613 17.4075C39.3066 18.761 36.6823 18.8557 34.6088 18.8746H1.57094V18.8888ZM72.1433 14.9416C71.923 16.0207 71.3388 16.9957 70.4912 17.7104C69.6388 18.425 68.5709 18.832 67.4599 18.8699C65.2618 18.8699 63.7917 17.1093 64.1796 14.9416C64.3998 13.8625 64.9841 12.8876 65.8317 12.1729C66.6841 11.4583 67.752 11.0512 68.863 11.0134C71.061 11.0134 72.5312 12.774 72.1433 14.9416Z" fill="url(#lg1)"/><defs><linearGradient id="lg1" x1="0" y1="11" x2="140.125" y2="11" gradientUnits="userSpaceOnUse"><stop offset="0.06" stop-color="#F3EDDF" stop-opacity="0"/><stop offset="0.25" stop-color="#F3EDDF"/><stop offset="0.75" stop-color="#F3EDDF"/><stop offset="0.94" stop-color="#F3EDDF" stop-opacity="0"/></linearGradient></defs></svg></div><div class="mid">Flow × KJ Village — Riyadh</div><div class="conf">Private &amp; confidential</div></header>
+<nav class="dots" id="dots"></nav>
+
+<!-- COVER -->
+<section class="card dark" id="cover" data-t="Cover">
+  <video class="bg" src="media/v_sp.mp4" poster="media/v_sp.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask"></div>
+  <div class="wrap z">
+    <div class="lock rv"><svg width="141" height="22" viewBox="0 0 141 22" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.57094 18.8888C0.694589 18.8888 -0.0141517 19.5988 0.000214616 20.4696C0.014581 21.3405 0.756843 21.9936 1.62361 21.9936H36.7925C41.61 21.9368 44.2103 19.1965 44.9765 15.3392C44.9765 15.3297 44.9765 15.325 44.9765 15.3155L45.7667 11.0086H47.3613C47.8067 10.9944 48.2329 10.8288 48.5729 10.5448C48.9129 10.2608 49.1428 9.86801 49.2337 9.43732C49.2816 9.24327 49.2816 9.04449 49.2337 8.85518C49.1906 8.66113 49.0997 8.48602 48.9704 8.32983C48.8411 8.17838 48.683 8.05532 48.5011 7.97487C48.3191 7.89441 48.1228 7.85655 47.9216 7.86128H46.327L46.4227 7.33593L46.6095 6.28997C46.7867 5.42386 47.2512 4.64293 47.9312 4.07499C48.6112 3.50705 49.4636 3.17575 50.3591 3.14735C50.7566 3.13315 51.1541 3.20888 51.518 3.3698C51.8819 3.53071 52.2028 3.77209 52.4566 4.07499C52.7104 4.37789 52.8924 4.73759 52.9834 5.12095C53.0744 5.50431 53.0744 5.90187 52.9834 6.28524L51.2977 15.7131C50.68 19.187 53.0265 21.9983 56.5462 21.9983C57.5615 21.9747 58.5671 21.7522 59.4961 21.3452C60.4251 20.9382 61.2632 20.3513 61.9623 19.6177C62.5274 20.3797 63.2745 20.995 64.1365 21.4067C64.9984 21.8232 65.9466 22.022 66.9044 21.9936C70.8647 21.9936 74.6383 18.8273 75.3374 14.9227C75.7397 12.6699 75.0262 10.6631 73.5991 9.37106C73.9535 8.91197 74.4036 8.53808 74.9256 8.27304C75.4428 8.008 76.0174 7.86601 76.6017 7.84708C76.9991 7.83288 77.3966 7.90861 77.7606 8.06952C78.1245 8.23044 78.4454 8.47182 78.6992 8.77945C78.953 9.08236 79.1349 9.44205 79.2259 9.82541C79.3169 10.2088 79.3169 10.6111 79.2259 10.9944L78.2346 16.5271C77.7079 19.5514 79.7623 21.9983 82.8319 21.9983C84.4122 21.9699 85.9302 21.3831 87.1083 20.3466C87.5584 20.8814 88.1187 21.3073 88.7604 21.5913C89.3973 21.8753 90.0965 22.0173 90.7956 21.9983C93.87 21.9983 96.7912 19.5562 97.3467 16.5271L97.5718 15.2729C97.5718 15.2729 97.5766 15.2445 97.5814 15.2303L98.1752 12.0073C98.6588 9.6077 100.713 7.85654 103.256 7.85654H138.502C139.368 7.85181 140.111 7.20341 140.125 6.34676C140.139 5.47592 139.431 4.76599 138.554 4.76599H103.27C99.2718 4.79439 95.8526 7.56311 95.0864 11.4204C95.0864 11.4299 95.0864 11.4346 95.0864 11.4441L94.4926 14.6813C94.4926 14.6813 94.4926 14.6813 94.4926 14.6861L94.3729 15.3392L94.1622 16.5319C94.0233 17.1755 93.6737 17.753 93.1661 18.1742C92.6585 18.5954 92.0216 18.8368 91.3559 18.8604C91.059 18.8699 90.7669 18.8131 90.4939 18.6948C90.221 18.5765 89.9815 18.3966 89.7948 18.1742C89.6032 17.9517 89.4691 17.6867 89.3973 17.4027C89.3255 17.1187 89.3207 16.8206 89.3829 16.5366L90.652 9.43259C90.6999 9.23854 90.6999 9.03976 90.652 8.85045C90.6089 8.6564 90.5179 8.48128 90.3886 8.3251C90.2641 8.17365 90.1013 8.05059 89.9193 7.97013C89.7373 7.88967 89.5362 7.85181 89.3398 7.85654C88.8945 7.87074 88.4683 8.03639 88.1283 8.32036C87.7883 8.60434 87.5536 8.99716 87.4674 9.42785L86.1984 16.5319C86.0595 17.1755 85.7099 17.753 85.2023 18.1742C84.6947 18.5954 84.0578 18.8368 83.397 18.8604C83.1001 18.8699 82.8079 18.8131 82.535 18.6948C82.262 18.5765 82.0226 18.3966 81.8358 18.1742C81.6443 17.9517 81.5102 17.6867 81.4383 17.4027C81.3665 17.1187 81.3617 16.8206 81.424 16.5366L82.4153 11.0039C83.033 7.52998 80.6817 4.71866 77.1667 4.71866C74.7388 4.71866 72.3875 6.05806 70.9605 8.02693C70.4576 7.91334 69.9453 7.85654 69.4329 7.85654C65.4725 7.85654 61.699 11.0276 60.9998 14.9322L60.8609 15.7178C60.6837 16.5839 60.2192 17.3649 59.5392 17.9328C58.8592 18.5055 58.002 18.832 57.1113 18.8604C55.3538 18.8604 54.238 17.4642 54.487 15.7131L56.1727 6.28524C56.7952 2.81132 54.4487 0 50.929 0C47.4092 0 44.0523 2.81132 43.4345 6.28524L43.152 7.85654H41.5573C41.112 7.87074 40.6858 8.03639 40.3458 8.32036C40.0058 8.60434 39.7711 8.99716 39.6849 9.42785C39.6418 9.6219 39.6418 9.82068 39.6849 10.01C39.7328 10.204 39.819 10.3792 39.9483 10.5306C40.0776 10.6821 40.2356 10.8051 40.4176 10.8856C40.5996 10.966 40.7959 11.0039 40.997 10.9992H42.5869C42.5869 10.9992 42.1942 13.2851 41.9883 14.2838C41.8925 14.7571 41.7824 15.3392 41.5908 15.7841C41.3322 16.3804 40.997 16.9294 40.5613 17.4075C39.3066 18.761 36.6823 18.8557 34.6088 18.8746H1.57094V18.8888ZM72.1433 14.9416C71.923 16.0207 71.3388 16.9957 70.4912 17.7104C69.6388 18.425 68.5709 18.832 67.4599 18.8699C65.2618 18.8699 63.7917 17.1093 64.1796 14.9416C64.3998 13.8625 64.9841 12.8876 65.8317 12.1729C66.6841 11.4583 67.752 11.0512 68.863 11.0134C71.061 11.0134 72.5312 12.774 72.1433 14.9416Z" fill="url(#lg2)"/><defs><linearGradient id="lg2" x1="0" y1="11" x2="140.125" y2="11" gradientUnits="userSpaceOnUse"><stop offset="0.06" stop-color="#F3EDDF" stop-opacity="0"/><stop offset="0.25" stop-color="#F3EDDF"/><stop offset="0.75" stop-color="#F3EDDF"/><stop offset="0.94" stop-color="#F3EDDF" stop-opacity="0"/></linearGradient></defs></svg><span class="x">×</span><span style="font-family:var(--disp);font-size:44px;text-transform:uppercase;letter-spacing:.02em">KJ Village</span></div>
+    <h1 class="rv d1">Introducing<br><span class="g">Flow Village</span></h1>
+    <p class="lede rv d2">A proposal to reposition KJ Village as Flow’s flagship residential community in the Kingdom of Saudi Arabia.</p>
+    <div class="meta3 rv d3"><span>Riyadh, Saudi Arabia</span><span>December 2026</span><span class="gold">Private &amp; confidential</span></div>
+  </div>
+  <div class="vcap">Flow Science Park, Riyadh</div>
+</section>
+
+<!-- 01 THE OPPORTUNITY -->
+<section class="card light" id="p1" data-t="Our proposal">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kick rv">01 — The opportunity · <b>Our proposal</b></div>
+      <h2 class="rv d1">Our <span class="g">proposal</span></h2>
+      <p class="lede rv d2">We believe KJ Village presents an opportunity to create one of Riyadh’s leading residential communities.</p>
+      <p class="lede rv d2" style="margin-top:14px">With its mix of villas, townhouses and apartments, extensive amenities and established neighbourhood setting, the property has many of the foundations of a Flow community already in place.</p>
+      <p class="lede rv d3" style="margin-top:14px">We propose a partnership to reposition, lease and operate KJ Village as Flow Village, diversifying its sources of income and growing its long-term earnings potential.</p>
+    </div>
+    <div class="stats rv d2">
+      <div><div class="n"><span data-count="435">435</span> <small>residences</small></div><div class="l">Flow’s proposed flagship community in Saudi Arabia.</div></div>
+      <div><div class="n g"><small>SAR</small> <span data-count="81.9" data-dec="1">81.9</span><small>m</small></div><div class="l">Projected stabilised annual landlord income.</div></div>
+      <div><div class="n"><span data-count="20">20</span> <small>years</small></div><div class="l">Proposed management agreement.</div></div>
+      <p class="note">The proposal assumes a SAR 98m landlord-funded repositioning programme. Financial projections are indicative and subject to operating performance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card cream" id="p2" data-t="The next chapter">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kick rv">01 — The opportunity · <b>The next chapter</b></div>
+      <h2 class="rv d1">The next chapter<br><span class="g">for KJ Village</span></h2>
+      <p class="lede rv d2">Since 2019, KJ Village has been occupied by a single corporate tenant. With the existing lease coming to an end in 2027, there is an opportunity to reconsider the long-term positioning of the asset.</p>
+      <p class="lede rv d2" style="margin-top:14px">Rather than relying on securing another corporate tenant for the entire property, we believe KJ Village could be repositioned to appeal to a broader market of Saudi families, international residents, professionals and corporate occupiers.</p>
+      <p class="lede rv d3" style="margin-top:14px">This would diversify the property’s income and allow the landlord to participate in the future growth of the residential rental market.</p>
+    </div>
+    <div class="stats rv d2">
+      <div><div class="n"><small>SAR</small> <span data-count="80">80</span><small>m</small></div><div class="l">Current annual corporate rent.</div></div>
+      <div><div class="n"><small>c. SAR</small> <span data-count="72">72</span><small>m</small></div><div class="l">Estimated annual landlord income after operating costs.</div></div>
+      <div><div class="n g"><span data-count="100">100</span>%</div><div class="l">Current income derived from a single tenant.</div></div>
+      <p class="note">Current landlord income assumes operating costs equivalent to 10% of rent. Lease expiry and operating costs are to be confirmed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card dark" id="p5" data-t="The foundations">
+  <div class="wrap">
+    <div class="kick rv">01 — The opportunity · <b>The foundations</b></div>
+    <h2 class="rv d1">The foundations are<br><span class="g">already there</span></h2>
+    <p class="lede rv d2">One of the most compelling aspects of KJ Village is the scale of its existing amenity infrastructure. The property already has many of the facilities we would look to incorporate when developing a Flow community from the ground up.</p>
+    <div class="two rv d3" style="margin-top:40px;align-items:start">
+      <div><div class="sub">Sport &amp; wellness</div><div class="amen">
+        <span>Outdoor swimming pool</span><span>Indoor swimming pool</span><span class="g">Health club</span><span>Sports arena</span><span>Tennis courts</span><span>Squash courts</span><span>Walking paths</span></div></div>
+      <div><div class="sub">Community &amp; lifestyle</div><div class="amen">
+        <span class="g">Clubhouse</span><span>Cinema</span><span>Bowling alley</span><span>Restaurant</span><span class="g">Business hub</span><span>Event hall</span></div></div>
+    </div>
+    <p class="lede rv d4" style="margin-top:36px;max-width:820px">Our opportunity is to reimagine these spaces, integrate them into the Flow experience and realise more of their potential through active management and programming.</p>
+  </div>
+</section>
+
+<!-- 02 FLOW VILLAGE -->
+<section class="card dark" id="p6" data-t="Introducing Flow Village">
+  <video class="bg" src="media/v_olayahero.mp4" poster="media/v_olayahero.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask"></div>
+  <div class="wrap z" style="text-align:center">
+    <div class="kick rv">02 — <b>Flow Village</b></div>
+    <h1 class="rv d1">Flow <span class="g">Village</span></h1>
+    <p class="lede rv d2" style="margin:24px auto 0;font-size:clamp(19px,1.7vw,24px);color:var(--moon)">Flow’s first villa-led residential community in Saudi Arabia.</p>
+    <p class="lede rv d2" style="margin:16px auto 0">A neighbourhood that offers residents the privacy and space of their own residence, alongside the amenities, services and community of Flow.</p>
+    <p class="lede rv d3" style="margin:16px auto 0">Our ambition is for KJ Village to become our flagship community in the Kingdom.</p>
+  </div>
+  <div class="vcap">Flow Olaya, Riyadh</div>
+</section>
+
+<section class="card dark" id="p7" data-t="The clubhouse">
+  <div class="wrap bawrap">
+    <div>
+      <div class="kick rv">02 — Flow Village · <b>The clubhouse</b></div>
+      <h2 class="rv d1">The <span class="g">clubhouse</span></h2>
+      <p class="lede rv d2">The clubhouse becomes the heart of Flow Village.</p>
+      <p class="lede rv d2" style="margin-top:14px">We propose to reposition the existing reception and communal spaces as a welcoming environment for residents, their guests and prospective tenants.</p>
+      <p class="lede rv d3" style="margin-top:14px">It will serve as the central point for resident services, leasing, community events and everyday social interaction.</p>
+    </div>
+    <div class="rv d2"><div class="ba" data-pairs="lobby"></div><div class="cap">Existing property / Proposed Flow Village concept · drag to compare</div></div>
+  </div>
+</section>
+
+<section class="card dark" id="p8" data-t="WorkFlow">
+  <div class="wrap bawrap">
+    <div>
+      <div class="kick rv">02 — Flow Village · <b>WorkFlow</b></div>
+      <h2 class="rv d1">Work<span class="g">Flow</span></h2>
+      <p class="lede rv d2">A place to work, meet and collaborate without leaving the neighbourhood.</p>
+      <p class="lede rv d2" style="margin-top:14px">The existing business hub provides an opportunity to introduce WorkFlow, bringing the coworking experience already offered within our Riyadh communities to KJ Village.</p>
+      <p class="lede rv d3" style="margin-top:14px">For residents working remotely or flexibly, it becomes an extension of their residence and another reason to spend time within the community.</p>
+      <img class="rv d3" src="media/narjis_cowork.jpg" alt="WorkFlow coworking at Flow Narjis" style="width:100%;height:20vh;object-fit:cover;border-radius:4px;margin-top:24px"><div class="cap">WorkFlow at Flow Narjis, Riyadh</div>
+    </div>
+    <div class="rv d2"><div class="ba" data-pairs="cowork"></div><div class="cap">Existing property / Proposed Flow Village concept · drag to compare</div></div>
+  </div>
+</section>
+
+<section class="card dark" id="p9" data-t="Sport & wellness">
+  <div class="wrap bawrap">
+    <div>
+      <div class="kick rv">02 — Flow Village · <b>Sport &amp; wellness</b></div>
+      <h2 class="rv d1">Sport &amp;<br><span class="g">wellness</span></h2>
+      <p class="lede rv d2">KJ Village’s existing sports and wellness facilities are among its greatest differentiators.</p>
+      <p class="lede rv d2" style="margin-top:14px">Through refurbishment, equipment upgrades and active programming, we propose to make these facilities a central part of everyday life at Flow Village.</p>
+      <p class="lede rv d3" style="margin-top:14px">From swimming and fitness to tennis, squash and organised social sport, the community has the infrastructure to support residents of all ages.</p>
+    </div>
+    <div class="rv d2"><div class="tabs batabs"></div><div class="ba" data-pairs="pool,gym"></div><div class="cap">Existing property / Proposed Flow Village concept · drag to compare</div></div>
+  </div>
+</section>
+
+<section class="card dark" id="p10" data-t="The residences">
+  <div class="wrap">
+    <div class="two" style="align-items:end">
+      <div><div class="kick rv">02 — Flow Village · <b>The residences</b></div><h2 class="rv d1">The <span class="g">residences</span></h2></div>
+      <div>
+        <p class="lede rv d2" style="margin-top:0">The residences will be repositioned in line with Flow’s design standards, with a consistent approach to materials, furnishings and interiors.</p>
+        <p class="lede rv d2" style="margin-top:12px">The proposed furnishing packages will respond to the different sizes and requirements of the apartments, townhouses and villas, while retaining the existing architecture and layouts wherever practical.</p>
+        <p class="lede rv d3" style="margin-top:12px">The objective is to create residences that feel considered, comfortable and ready to live in from the day residents arrive.</p>
+      </div>
+    </div>
+    <div class="rv d3" style="margin-top:34px"><div class="tabs batabs"></div><div class="ba" data-pairs="living,bed" style="max-height:62vh"></div>
+    <div class="cap">Existing property / Proposed Flow Village interiors — conceptual renders · drag to compare</div></div>
+  </div>
+</section>
+
+<section class="card light" id="p11" data-t="Life at Flow Village">
+  <div class="wrap two" style="grid-template-columns:1.2fr 1fr;align-items:center">
+    <div>
+      <div class="kick rv">02 — Flow Village · <b>Life at Flow Village</b></div>
+      <h2 class="rv d1">Life at<br><span class="g">Flow Village</span></h2>
+      <p class="lede rv d2">What makes a Flow community is not simply the design of its buildings or the quality of its amenities. It is how those spaces are used. Our resident experience team brings the community together through a programme of activities built around Flow’s existing practices.</p>
+      <div class="prac rv d3">
+        <div><h3>Meaningful relationships</h3><p>Shared meals, neighbourhood gatherings and events for residents and their families.</p></div>
+        <div><h3>Soul practice</h3><p>Mindfulness, reflection and opportunities to unwind.</p></div>
+        <div><h3>Physical practice</h3><p>Fitness classes, swimming, tennis and organised social sport.</p></div>
+        <div><h3>Local connections</h3><p>Celebrating Saudi culture and building relationships with local businesses and communities.</p></div>
+        <div><h3>Conscious learning</h3><p>Creative workshops, educational activities and opportunities to learn together.</p></div>
+        <div><h3>Nature immersion</h3><p>Making the most of the neighbourhood’s outdoor spaces through walking groups and outdoor activities.</p></div>
+      </div>
+      <p class="small" style="margin-top:20px">Programming will be tailored to Flow Village and its residents.</p>
+    </div>
+    <div class="mosaic rv d2">
+      <figure class="tall"><video class="m" src="media/v_narjis.mp4" poster="media/v_narjis.jpg" muted loop playsinline preload="metadata"></video><figcaption>Morning matcha &amp; movement — Flow Narjis</figcaption></figure>
+      <figure><img src="media/oud.jpg" alt="Oud player at a Saudi Night event, Flow Granada"><figcaption>Saudi Night — Flow Granada</figcaption></figure>
+      <figure><video class="m" src="media/v_spyoga.mp4" poster="media/v_spyoga.jpg" muted loop playsinline preload="metadata"></video><figcaption>Residents’ lounge — Flow Science Park</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 WHY FLOW -->
+<section class="card dark" id="p12" data-t="Established in Riyadh">
+  <video class="bg" src="media/v_olaya.mp4" poster="media/v_olaya.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask side"></div>
+  <div class="wrap z two" style="align-items:end">
+    <div>
+      <div class="kick rv">03 — Why Flow · <b>Established in Riyadh</b></div>
+      <h2 class="rv d1">Established<br><span class="g">in Riyadh</span></h2>
+      <p class="lede rv d2">Flow has an established presence in Saudi Arabia, with more than 1,000 residences across six communities in Riyadh, either operating or launching soon.</p>
+      <p class="lede rv d2" style="margin-top:14px">Our local platform brings together design, leasing, operations, hospitality and resident experience within a single operating model.</p>
+      <p class="lede rv d3" style="margin-top:14px">KJ Village would benefit from an established team, existing market knowledge and an operating platform already serving residents in the Kingdom.</p>
+    </div>
+    <div class="stats rv d2" style="border-color:rgba(220,211,194,.2)">
+      <div><div class="n"><span data-count="1000" data-sep="1">1,000</span>+</div><div class="l">Residences in Saudi Arabia, operating and launching soon</div></div>
+      <div><div class="n g" data-count="6">6</div><div class="l">Communities in Riyadh, operating and launching soon</div></div>
+      <p class="note">Includes communities currently operating and those launching soon.</p>
+    </div>
+  </div>
+  <div class="vcap">Flow Olaya, Riyadh</div>
+</section>
+
+<section class="card dark csi" id="cs1v" data-t="Case study · Granada">
+  <video class="bg" src="media/v_granada.mp4" poster="media/v_granada.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask" style="background:linear-gradient(180deg,rgba(42,33,24,.55),rgba(42,33,24,.25) 40%,rgba(42,33,24,.9))"></div>
+  <div class="wrap z" style="margin-top:auto">
+    <div class="kick rv">03 — Why Flow · <b>Case study 01</b></div>
+    <div class="cshead rv d1"><h2 style="font-size:clamp(48px,7vw,110px)">Flow <span class="g">Granada</span></h2><div class="cssub">Delivering at scale</div></div>
+    <p class="lede rv d1" style="max-width:820px;color:var(--moon)">Flow’s largest operating residential community in Riyadh, comparable in scale to KJ Village.</p>
+    <div class="csm rv d2">
+      <div><div class="n" data-count="437">437</div><div class="l">Residences</div></div>
+      <div><div class="n g"><span data-count="97.5" data-dec="1">97.5</span>%</div><div class="l">Leased</div></div>
+      <div><div class="n">+<span data-count="21">21</span>%</div><div class="l">Market rental premium</div></div>
+    </div>
+  </div>
+  <div class="vcap">Flow Granada, Riyadh</div>
+</section>
+<section class="card light cs" id="cs1" data-t="Granada · detail">
+  <div class="wrap">
+    <div class="kick rv">03 — Why Flow · <b>Case study 01</b></div>
+    <div class="cshead rv d1"><h2>Flow <span class="g">Granada</span></h2><div class="cssub">Delivering at scale</div></div>
+    
+    
+    <div class="csbody rv d3" style="grid-template-columns:1fr"><div class="csrows wide">
+        <div><b>The property</b><p>437 residences, predominantly family-oriented two- and three-bedroom apartments. Opened April 2025.</p></div>
+        <div><b>Leasing performance</b><p>Achieved 91% occupancy within 17 months.</p></div>
+        <div><b>Rental performance</b><p>Rents achieved a 21% premium to the market.</p></div>
+        <div><b>Income continuity</b><p>97% of expiring leases renewed or re-let.</p></div>
+        <div><b>Resident satisfaction</b><p>4.35/5 across 159 Google reviews.</p></div>
+        <div class="rel"><b>Relevance to KJ Village</b><p>Demonstrates Flow’s ability to lease and operate a family-oriented residential community of comparable scale.</p></div>
+      </div>
+    </div>
+    <figure class="quote rv d3">
+      <div class="stars" aria-label="Five stars">★★★★★</div>
+      <blockquote>“I’ve been living at Flow Granada for a few months now, and I absolutely love it. The location is excellent, the people are wonderful, and the services are consistently top-notch. The security team is especially friendly and helpful. Rather than being tucked away in some isolated ‘luxury’ compound, it’s refreshing to live in the heart of Riyadh and genuinely engage with the local community. The era of expats living secluded behind compound walls is over, and I’m glad Flow has embraced this more open, integrated approach.”</blockquote>
+      <figcaption>Google review · Flow Granada resident</figcaption>
+    </figure>
+    <p class="small" style="margin-top:14px">Source: Flow operating data, 7 December 2026.</p>
+  </div>
+</section>
+
+<section class="card dark csi" id="cs2v" data-t="Case study · Narjis">
+  <video class="bg" src="media/v_narjisA.mp4" poster="media/v_narjisA.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask" style="background:linear-gradient(180deg,rgba(42,33,24,.55),rgba(42,33,24,.25) 40%,rgba(42,33,24,.9))"></div>
+  <div class="wrap z" style="margin-top:auto">
+    <div class="kick rv">03 — Why Flow · <b>Case study 02</b></div>
+    <div class="cshead rv d1"><h2 style="font-size:clamp(48px,7vw,110px)">Flow <span class="g">Narjis</span></h2><div class="cssub">Building and sustaining demand</div></div>
+    <p class="lede rv d1" style="max-width:820px;color:var(--moon)">Demonstrating Flow’s ability to capture both individual and corporate residential demand.</p>
+    <div class="csm rv d2">
+      <div><div class="n" data-count="476">476</div><div class="l">Residences across East and West</div></div>
+      <div><div class="n g"><span data-count="95">95</span>%</div><div class="l">Expiring East leases renewed or re-let</div></div>
+      <div><div class="n"><span data-count="100">100</span>%</div><div class="l">Corporate occupancy at West</div></div>
+    </div>
+  </div>
+  <div class="vcap">Flow Narjis, Riyadh</div>
+</section>
+<section class="card cream cs" id="cs2" data-t="Narjis · detail">
+  <div class="wrap">
+    <div class="kick rv">03 — Why Flow · <b>Case study 02</b></div>
+    <div class="cshead rv d1"><h2>Flow <span class="g">Narjis</span></h2><div class="cssub">Building and sustaining demand</div></div>
+    
+    
+    <div class="csbody rv d3">
+      <div class="csrows">
+        <div><b>The property</b><p>Two sister communities in north Riyadh, each comprising 238 residences.</p></div>
+        <div><b>Individual leasing</b><p>Narjis East achieved 92% occupancy within 14 months, subsequently peaking at 98%.</p></div>
+        <div><b>Corporate leasing</b><p>Narjis West fully occupied by a single corporate tenant since December 2025.</p></div>
+        <div><b>Rental performance</b><p>Rents achieved a 37% premium to the market.</p></div>
+        <div><b>Resident satisfaction</b><p>4.38/5 across 181 Google reviews at Narjis East.</p></div>
+        <div class="rel"><b>Relevance to KJ Village</b><p>Demonstrates Flow’s ability to combine individual residential leasing with corporate accommodation and serve both furnished and unfurnished demand.</p></div>
+      </div>
+      <div class="sisters">
+        <div class="sis"><div class="st">Narjis East</div><div class="sl">Individual residential leasing</div>
+          <div class="sv"><span class="g">92.4%</span><small>Currently leased</small></div><div class="sbar"><i style="width:92.4%"></i></div>
+          <div class="sv"><span>+37%</span><small>Market rental premium</small></div></div>
+        <div class="sis dk"><div class="st">Narjis West</div><div class="sl">Corporate leasing</div>
+          <div class="sv"><span class="g">100%</span><small>Occupied</small></div><div class="sbar"><i style="width:100%"></i></div>
+          <div class="sv"><span>238</span><small>Residences let to one corporate client</small></div></div>
+      </div>
+    </div>
+    <figure class="quote rv d3">
+      <div class="stars" aria-label="Five stars">★★★★★</div>
+      <blockquote>“Flow Narjis is an excellent place to live: calm, well run and genuinely welcoming, with a strong international community and modern, well maintained apartments. The facilities are equally impressive, including a superb gym with Technogym equipment, a swimming pool, bowling and a lovely terrace, alongside a range of other amenities. Victoria was outstanding throughout, she gave me a thoughtful tour, answered every question with care and made the whole experience feel effortless and reassuring. I would recommend Flow Narjis without hesitation.”</blockquote>
+      <figcaption>Google review · Flow Narjis resident</figcaption>
+    </figure>
+    <p class="small" style="margin-top:14px">Source: Flow operating data, 7 December 2026.</p>
+  </div>
+</section>
+<section class="card dark" id="cs2b" data-t="Narjis · before and after">
+  <div class="wrap bawrap" style="grid-template-columns:.8fr 1.4fr">
+    <div>
+      <div class="kick rv">03 — Why Flow · <b>Case study 02 · Flow Narjis</b></div>
+      <h2 class="rv d1">Before<br><span class="g">and after Flow</span></h2>
+      <p class="lede rv d2">Narjis shows the Flow repositioning applied to existing Riyadh residential buildings: a new palette, landscaping, shading and furnishings, within the original architecture.</p>
+      <p class="lede rv d3" style="margin-top:14px">The same approach would guide the repositioning of KJ Village.</p>
+    </div>
+    <div class="rv d2"><div class="tabs batabs"></div><div class="ba" data-pairs="nj_hall,nj_lobby,nj_facade,nj_walk" data-l="Before" data-r="After Flow" style="aspect-ratio:4/3"></div><div class="cap">Flow Narjis, Riyadh · drag to compare</div></div>
+  </div>
+</section>
+
+<section class="card dark cs" id="cs3" data-t="Case study · Olaya">
+  <div class="wrap">
+    <div class="kick rv">03 — Why Flow · <b>Case study 03</b></div>
+    <div class="cshead rv d1"><h2>Flow <span class="g">Olaya</span></h2><div class="cssub">Delivering a premium residential product</div></div>
+    <p class="lede rv d1" style="max-width:820px">Flow’s highest rental positioning per square metre within its Riyadh portfolio.</p>
+    <div class="csm rv d2">
+      <div><div class="n"><span data-count="206.8" data-dec="1">206.8</span>k</div><div class="l">Average annual rent (SAR)</div></div>
+      <div><div class="n g"><span data-count="1507" data-sep="1">1,507</span></div><div class="l">Annual rent (SAR/m²)</div></div>
+      <div><div class="n"><span data-count="100">100</span>%</div><div class="l">One-bedroom residences let</div></div>
+    </div>
+    <div class="csbody rv d3">
+      <div class="csrows">
+        <div><b>The property</b><p>113 fully furnished residences in central Riyadh. Opened April 2026.</p></div>
+        <div><b>Product positioning</b><p>Premium interiors, wellness, coworking and hospitality-led services.</p></div>
+        <div><b>Rental performance</b><p>Rents achieved a 38% premium to the market, with an average in-place annual rent of SAR 206,800.</p></div>
+        <div><b>Rental density</b><p>Highest achieved rent per square metre within Flow’s Riyadh portfolio.</p></div>
+        <div><b>Leasing performance</b><p>All 21 one-bedroom residences let; wider property remains in lease-up.</p></div>
+        <div class="rel"><b>Relevance to KJ Village</b><p>Demonstrates Flow’s experience in delivering and leasing a premium residential product.</p></div>
+      </div>
+      <div>
+        <div class="olpair"><img src="media/olaya_social.jpg" alt="Social club at Flow Olaya"><video src="media/v_olayahero.mp4" poster="media/v_olayahero.jpg" muted loop playsinline preload="metadata"></video></div>
+        <div class="cap">Flow Olaya, Riyadh</div>
+        <div class="sub" style="margin-top:22px">Rental positioning across the portfolio</div>
+        <div class="rp" id="rp"></div>
+        <p class="small" style="margin-top:10px">Average in-place annual rent, SAR/m². Different districts, unit sizes and product positioning. Not a like-for-like rental premium comparison.</p>
+      </div>
+    </div>
+    <figure class="quote rv d3">
+      <div class="stars" aria-label="Five stars">★★★★★</div>
+      <blockquote>“Unique location, tastefully designed and impeccably managed by a responsive and helpful team. Brand new amenities to enjoy while staying in Riyadh and discovering everything the city has to offer. Perfect combination!”</blockquote>
+      <figcaption>Google review · Flow Olaya</figcaption>
+    </figure>
+    <p class="small" style="margin-top:14px">Source: Flow operating data, 7 December 2026.</p>
+  </div>
+</section>
+
+<section class="card light" id="cs4" data-t="A proven platform">
+  <div class="wrap">
+    <div class="kick rv">03 — Why Flow · <b>Track record</b></div>
+    <h2 class="rv d1" style="max-width:none">A proven operating <span class="g">platform in Riyadh</span></h2>
+    <div class="tw rv d2"><table class="sumt"><thead><tr><th></th><th class="r">Granada</th><th class="r">Narjis East</th><th class="r">Olaya</th></tr><tr class="stat"><th></th><th class="r"><span class="badge ok">Stabilised</span></th><th class="r"><span class="badge ok">Stabilised</span></th><th class="r"><span class="badge up">Leasing up</span></th></tr></thead><tbody>
+      <tr><td>Residences</td><td class="r">437</td><td class="r">238</td><td class="r">113</td></tr>
+      <tr><td>Currently leased</td><td class="r">97.5%</td><td class="r">92.4%</td><td class="r">68.1%</td></tr>
+      <tr><td>Average annual rent</td><td class="r">167,400</td><td class="r">141,200</td><td class="r">206,800</td></tr>
+      <tr><td>Annual rent per m²</td><td class="r">1,203</td><td class="r">925</td><td class="r">1,507</td></tr>
+      <tr class="hl"><td>Market rental premium</td><td class="r">21%</td><td class="r">37%</td><td class="r">38%</td></tr>
+      <tr><td>Renewed or re-let</td><td class="r">97%</td><td class="r">95%</td><td class="r">—</td></tr>
+      <tr><td>Google rating</td><td class="r">4.35</td><td class="r">4.38</td><td class="r">4.23</td></tr>
+    </tbody></table></div>
+    <p class="small" style="margin-top:10px">Rents in SAR. Operating data as at 7 December 2026. Olaya remains in lease-up. Market rental premiums are Flow’s assessment against local comparable properties.</p>
+    <div class="props rv d3">
+      <div><div class="pn">Granada</div><p>We can operate at the scale of KJ Village.</p></div>
+      <div><div class="pn">Narjis</div><p>We can generate and sustain diverse sources of demand.</p></div>
+      <div><div class="pn">Olaya</div><p>We can deliver and lease a premium residential product.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="card dark" id="p14" data-t="A natural extension">
+  <video class="bg" src="media/v_narjisB.mp4" poster="media/v_narjisB.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="mask side"></div>
+  <div class="wrap z">
+    <div class="kick rv">03 — Why Flow · <b>A natural extension</b></div>
+    <h2 class="rv d1">A natural extension<br><span class="g">of our portfolio</span></h2>
+    <p class="lede rv d2">Flow’s existing Riyadh communities are apartment-led. As our residents’ circumstances change, particularly as they start or grow their families, their residential requirements change with them.</p>
+    <p class="lede rv d2" style="margin-top:14px">KJ Village gives us the opportunity to serve these residents with a product that we do not currently offer in Saudi Arabia. With <b style="color:var(--moon);font-weight:400">172 villas and townhouses</b>, including 154 with three or four bedrooms, Flow Village would introduce a significant family-oriented offering to our portfolio.</p>
+    <p class="lede rv d3" style="margin-top:14px">It would allow residents to move within the Flow ecosystem as their requirements evolve, while opening our brand to a broader segment of the Riyadh rental market.</p>
+  </div>
+  <div class="vcap">Flow Narjis, Riyadh</div>
+</section>
+
+<section class="card light" id="p15" data-t="Sources of demand">
+  <div class="wrap two" style="grid-template-columns:.8fr 1.2fr">
+    <div class="rv"><img class="photo" src="media/narjis_cafe.jpg" alt="Residents at the café, Flow Narjis" style="height:78vh"><div class="cap">Flow Narjis, Riyadh</div></div>
+    <div>
+      <div class="kick rv">03 — Why Flow · <b>Sources of demand</b></div>
+      <h2 class="rv d1">Three complementary<br><span class="g">sources of demand</span></h2>
+      <p class="lede rv d2">KJ Village’s mix of accommodation allows us to pursue multiple sources of residential demand rather than relying on a single tenant or customer segment.</p>
+      <div class="entries rv d2" style="margin-top:22px">
+        <div class="entry"><div><h3>Families</h3></div><p>The villas and townhouses will appeal to Saudi and international families seeking more space, privacy and access to shared recreational facilities within a residential neighbourhood.</p></div>
+        <div class="entry"><div><h3>Professionals</h3></div><p>The apartments will appeal to individuals and couples seeking furnished accommodation, hospitality-led services, coworking and wellness facilities.</p></div>
+        <div class="entry"><div><h3>Corporate</h3></div><p>Through our existing Corporate Solutions team, we will target businesses with ongoing accommodation requirements for employees, executives and relocating families.</p></div>
+      </div>
+      <p class="small" style="margin-top:16px">This approach diversifies the property’s leasing base while retaining the ability to benefit from corporate demand.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 THE INVESTMENT CASE -->
+<section class="card cream" id="p16" data-t="Rental positioning">
+  <div class="wrap">
+    <div class="kick rv">04 — The investment case · <b>Rental positioning</b></div>
+    <h2 class="rv d1" style="max-width:none">Rental <span class="g">positioning</span></h2>
+    <p class="lede rv d2" style="max-width:none">Our proposed rental positioning reflects the scale and quality of the property, its amenity offering and the introduction of Flow’s residential product and operating platform. The underwriting targets rents broadly in line with selected comparable properties across several residence types, with higher premiums assumed for studios and three-bedroom villas.</p>
+    <div class="tw rv d3"><table>
+      <thead><tr><th>Residence type</th><th class="r">Units</th><th class="r">Target annual rent</th><th style="width:34%"></th></tr></thead>
+      <tbody id="rentrows"></tbody></table></div>
+    <p class="small" style="margin-top:16px">All rents in SAR per annum. Comparable evidence and target rents remain subject to further validation.</p>
+  </div>
+</section>
+
+<section class="card light" id="p17" data-t="The operating model">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kick rv">04 — The investment case · <b>The operating model</b></div>
+      <h2 class="rv d1">The operating<br><span class="g">model</span></h2>
+      <p class="lede rv d2">Flow’s operating model is designed to generate income through residential leasing, complementary services and the commercial operation of selected amenity spaces.</p>
+      <p class="lede rv d3" style="margin-top:14px">Our approach integrates property management, hospitality, leasing and resident experience, with operating efficiencies supported by our existing Riyadh platform.</p>
+    </div>
+    <div class="rv d2">
+      <div class="bign"><small>SAR</small> <span data-count="113.5" data-dec="1">113.5</span><small>m</small></div>
+      <div class="l2">Projected gross revenue in Year 2.</div>
+      <table><thead><tr><th>Revenue stream</th><th class="r">Year 2 · SAR m</th></tr></thead><tbody>
+        <tr><td>Residential rental income</td><td class="r">99.9</td></tr><tr><td>Other income</td><td class="r">10.0</td></tr><tr><td>Retail and F&amp;B income</td><td class="r">3.6</td></tr><tr class="hl"><td>Total revenue</td><td class="r">113.5</td></tr></tbody></table>
+      <div class="bign g" style="margin-top:34px;font-size:clamp(48px,5vw,72px)"><small>SAR</small> <span data-count="83.5" data-dec="1">83.5</span><small>m</small></div>
+      <div class="l2">Projected property NOI in Year 2, after Flow’s base management fee and before capital expenditure and operating reserves.</div>
+      <p class="small" style="margin-top:12px">Based on current underwriting assumptions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card cream" id="p18" data-t="Investing in the property">
+  <div class="wrap two" style="align-items:center">
+    <div class="rv"><video class="m wide" src="media/v_build.mp4" poster="media/v_build.jpg" muted loop playsinline preload="metadata" style="height:64vh"></video><div class="cap">Repositioning works under way at Flow Olaya, Riyadh</div></div>
+    <div>
+      <div class="kick rv">04 — The investment case · <b>Investing in the property</b></div>
+      <h2 class="rv d1">Investing in<br><span class="g">the property</span></h2>
+      <p class="lede rv d2">The proposed repositioning programme focuses on the residences and existing amenity spaces, bringing the property in line with Flow’s design and operating standards. The existing buildings and infrastructure provide the foundation for the transformation.</p>
+      <table class="rv d2"><thead><tr><th>Investment</th><th class="r">SAR m</th></tr></thead><tbody>
+        <tr><td>Fit-out of residences and amenities</td><td class="r">95.5</td></tr><tr><td>Flow design fee</td><td class="r">2.5</td></tr><tr class="hl"><td>Total investment</td><td class="r">98.0</td></tr></tbody></table>
+      <p class="lede rv d3" style="font-size:16px">Flow will lead the design process and work with the landlord to agree the detailed scope, specification, budget and phasing of the works. The final investment requirement will be confirmed following technical due diligence.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card light" id="p19" data-t="Projected landlord income">
+  <div class="wrap">
+    <div class="kick rv">04 — The investment case · <b>Projected landlord income</b></div>
+    <div class="two" style="align-items:end"><h2 class="rv d1">Projected<br><span class="g">landlord income</span></h2>
+    <div><p class="lede rv d2" style="margin-top:0">Following the initial lease-up period, Flow Village is projected to generate increasing annual income for the landlord.</p>
+    <p class="lede rv d2" style="margin-top:12px">The proposed commercial structure provides for a SAR 70m annual priority distribution from month 19, together with an 80% share of distributable surplus.</p></div></div>
+    <div class="incgrid">
+      <div class="rv d2">
+        <div class="bign g" style="font-size:clamp(48px,5vw,76px)"><small>SAR</small> 81.9<small>m</small></div><div class="l2">Projected stabilised annual landlord income.</div>
+        <div class="bign" style="font-size:clamp(48px,5vw,76px);margin-top:22px"><small>SAR</small> 98.0<small>m</small></div><div class="l2">Projected landlord income in Year 10.</div>
+        <p class="lede" style="font-size:16px;margin-top:22px">As occupancy stabilises and rental income grows, the landlord participates directly in the operating performance of the property.</p>
+      </div>
+      <div class="chartwrap rv d3" style="margin-top:0"><svg id="inc" viewBox="0 0 1000 420" width="100%" role="img" aria-label="Projected landlord distributions, Years 1 to 10"></svg><div class="tip" id="tip"></div>
+        <div class="legend" style="color:var(--mid)"><span><i style="background:var(--esp);height:10px;width:10px"></i>Priority distribution</span><span><i style="background:var(--olive);height:10px;width:10px"></i>Landlord share of surplus</span></div></div>
+    </div>
+    <p class="small" style="margin-top:16px">SAR m. Distributions exclude the initial repositioning investment. Priority distributions are payable from available property cash flow and are not guaranteed.</p>
+  </div>
+</section>
+
+<section class="card dark" id="p20" data-t="Long-term income">
+  <div class="wrap">
+    <div class="kick rv">04 — The investment case · <b>A different approach</b></div>
+    <h2 class="rv d1">A different approach<br><span class="g">to long-term income</span></h2>
+    <div class="two rv d2" style="margin-top:28px;align-items:start">
+      <p class="lede" style="margin-top:0">The alternative to repositioning KJ Village is to secure another corporate tenant or pursue a conventional leasing strategy. A replacement corporate lease offers the potential for relatively straightforward income, but retains exposure to a single occupier and may require a period of vacancy, landlord investment or rental concessions.</p>
+      <p class="lede" style="margin-top:0">Flow Village offers an alternative model, with income generated across 435 residences and complementary commercial activities. The longer-term opportunity is to establish a diversified residential income stream in which the landlord participates in the property’s future rental growth and operating performance.</p>
+    </div>
+    <div class="cmp rv d3">
+      <div><div class="sub">Ten-year comparison</div><table class="dt"><thead><tr><th>SAR m</th><th class="r">Flow Village</th><th class="r">Corporate lease</th></tr></thead><tbody>
+        <tr><td>Landlord income</td><td class="r">838.9</td><td class="r">720.0</td></tr><tr><td>Initial investment</td><td class="r">(98.0)</td><td class="r">(98.0)</td></tr><tr class="hl"><td>Net cumulative cash flow</td><td class="r">740.9</td><td class="r">622.0</td></tr></tbody></table></div>
+      <div><div class="sub">Twenty-year comparison</div><table class="dt"><thead><tr><th>SAR m</th><th class="r">Flow Village</th><th class="r">Corporate lease</th></tr></thead><tbody>
+        <tr><td>Landlord income</td><td class="r">1,987.8</td><td class="r">1,440.0</td></tr><tr><td>Initial investment</td><td class="r">(98.0)</td><td class="r">(98.0)</td></tr><tr class="hl"><td>Net cumulative cash flow</td><td class="r">1,889.8</td><td class="r">1,342.0</td></tr></tbody></table></div>
+    </div>
+    <p class="small" style="margin-top:16px;max-width:1000px">The corporate lease scenario assumes annual rent of SAR 80m, landlord costs of 10%, no escalation, no vacancy, no leasing concessions and the same SAR 98m refurbishment investment as Flow Village. Both scenarios are nominal and undiscounted. Flow Village generates lower income during the initial lease-up period.</p>
+  </div>
+</section>
+
+<!-- 05 THE PARTNERSHIP -->
+<section class="card light" id="p21" data-t="A long-term partnership">
+  <div class="wrap">
+    <div class="kick rv">05 — The partnership · <b>A long-term partnership</b></div>
+    <h2 class="rv d1">A long-term<br><span class="g">partnership</span></h2>
+    <div class="two rv d2" style="margin-top:24px;align-items:start">
+      <p class="lede" style="margin-top:0">We propose a management partnership that combines the landlord’s ownership of the asset with Flow’s design, leasing and operating capabilities. The landlord retains ownership of KJ Village and funds the agreed repositioning programme. Flow takes responsibility for the design, positioning, leasing and day-to-day management of the community.</p>
+      <p class="lede" style="margin-top:0">The proposed structure aligns both parties around the long-term performance of the property.</p>
+    </div>
+    <div class="roles rv d3">
+      <div><h3>The landlord</h3><ul><li>Retains ownership of the real estate.</li><li>Funds the agreed repositioning programme.</li><li>Receives a priority distribution of SAR 70m a year from available cash flow following the initial lease-up period.</li><li>Participates in 80% of distributable surplus.</li></ul></div>
+      <div><h3 class="g">Flow</h3><ul><li>Leads the design and repositioning strategy.</li><li>Introduces the Flow brand and operating platform.</li><li>Manages marketing, leasing and resident acquisition.</li><li>Operates the residences and amenities.</li><li>Delivers the resident experience and community programming.</li><li>Participates in 20% of distributable surplus.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="card cream" id="p22" data-t="How the partnership works">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kick rv">05 — The partnership · <b>How it works</b></div>
+      <h2 class="rv d1">How the<br><span class="g">partnership works</span></h2>
+      <p class="lede rv d2">During the first 18 months, the focus will be on repositioning the property, building occupancy and establishing Flow Village. Distributable cash flow during this period will be shared 80:20 between the landlord and Flow.</p>
+      <p class="lede rv d3" style="margin-top:14px">From month 19, the landlord will receive a SAR 70m annual priority distribution from available cash flow before the remaining distributable surplus is shared.</p>
+    </div>
+    <div class="rv d2">
+      <div class="sub" style="color:#8A5A00">Illustrative Year 3</div>
+      <table style="margin-top:12px"><thead><tr><th>Cash flow</th><th class="r">SAR m</th></tr></thead><tbody>
+        <tr><td>Gross revenue</td><td class="r">116.9</td></tr><tr><td>Operating costs</td><td class="r">(19.2)</td></tr><tr><td>Flow base management fee</td><td class="r">(11.7)</td></tr><tr><td>Capital expenditure and operating reserves</td><td class="r">(1.1)</td></tr>
+        <tr class="sub"><td>Distributable cash</td><td class="r">84.9</td></tr><tr><td>Landlord priority distribution</td><td class="r">70.0</td></tr><tr><td>Landlord share of surplus</td><td class="r">11.9</td></tr>
+        <tr class="hl"><td>Total landlord distributions</td><td class="r">81.9</td></tr></tbody></table>
+      <p class="small" style="margin-top:12px">Illustrative figures based on the current underwriting. Rounded figures may not sum. The priority distribution is payable from available property cash flow and is not guaranteed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card light" id="p23" data-t="Principal terms">
+  <div class="wrap">
+    <div class="kick rv">05 — The partnership · <b>Principal terms</b></div>
+    <h2 class="rv d1">Principal<br><span class="g">commercial terms</span></h2>
+    <div class="tw rv d2"><table><thead><tr><th style="width:34%">Term</th><th>Proposal</th></tr></thead><tbody>
+      <tr><td>Structure</td><td>Management agreement</td></tr><tr><td>Term</td><td>20 years</td></tr><tr><td>Target commencement</td><td>1 July 2027</td></tr>
+      <tr><td>Initial stabilisation period</td><td>18 months</td></tr><tr><td>Annual priority distribution</td><td>SAR 70m from month 19</td></tr><tr><td>Escalation</td><td>5% in Year 6 and every five years thereafter</td></tr>
+      <tr><td>Base management fee</td><td>10% of gross revenue</td></tr><tr><td>Profit share</td><td>80% landlord / 20% Flow</td></tr><tr><td>Capital expenditure reserve</td><td>1% of gross revenue</td></tr>
+      <tr><td>Repositioning investment</td><td>SAR 98m, funded by the landlord</td></tr><tr><td>Design fee</td><td>SAR 2.5m, included within the repositioning investment</td></tr></tbody></table></div>
+    <p class="small" style="margin-top:14px">Indicative and subject to contract. The priority distribution is payable from available property cash flow and does not constitute a rental guarantee.</p>
+  </div>
+</section>
+
+<section class="card cream" id="p24" data-t="The road to Flow Village">
+  <div class="wrap">
+    <div class="kick rv">05 — The partnership · <b>The road to Flow Village</b></div>
+    <h2 class="rv d1">The road to<br><span class="g">Flow Village</span></h2>
+    <p class="lede rv d2" style="max-width:900px">We propose to work closely with the landlord to ensure an effective transition from the existing corporate lease to Flow Village. The programme will be developed around the existing tenant’s departure, the scope of repositioning works and a phased approach to leasing and mobilisation.</p>
+    <div class="tl rv d3">
+      <div class="m"><div class="d">Q1 2027</div><div class="t">Commercial agreement</div><p>Agree heads of terms and commence joint technical and financial due diligence.</p></div>
+      <div class="m"><div class="d">H1 2027</div><div class="t">Design &amp; mobilisation</div><p>Agree design scope, specification, budget, phasing and leasing strategy.</p></div>
+      <div class="m k"><div class="d">July 2027</div><div class="t">Target launch</div><p>Commence leasing and operational mobilisation.</p></div>
+      <div class="m"><div class="d">Aug 2028</div><div class="t">Target stabilised occupancy</div><p>Target occupancy of approximately 93%.</p></div>
+      <div class="m k"><div class="d">Jan 2029</div><div class="t">Priority distribution</div><p>Commencement of the SAR 70m annual priority distribution.</p></div>
+    </div>
+    <p class="small" style="margin-top:34px">Indicative programme, subject to agreement, technical due diligence and the existing tenant’s departure.</p>
+  </div>
+</section>
+
+<section class="card dark" id="p25" data-t="Looking ahead">
+  <img class="bg" src="media/granada_lounge.jpg" alt="Residents’ lounge at Flow Granada, Riyadh">
+  <div class="mask"></div>
+  <div class="wrap z">
+    <div class="kick rv">Looking ahead</div>
+    <h2 class="rv d1" style="font-size:clamp(48px,8vw,120px)">Let’s build<br><span class="g">Flow Village.</span></h2>
+    <p class="lede rv d2">KJ Village already has the scale, residences, amenities and infrastructure of an exceptional residential neighbourhood.</p>
+    <p class="lede rv d2" style="margin-top:14px">Together, we have the opportunity to realise more of its potential and establish Flow’s flagship community in Saudi Arabia.</p>
+    <div class="steps rv d3">
+      <div><b>01</b>Agree the principal commercial terms</div>
+      <div><b>02</b>Undertake joint technical and financial due diligence</div>
+      <div><b>03</b>Finalise the management agreement and repositioning programme</div>
+    </div>
+  </div>
+  <div class="vcap">Flow Granada, Riyadh</div>
+</section>
+
+<!-- APPENDIX -->
+<section class="card light" id="apx" data-t="Appendix">
+  <div class="wrap">
+    <div class="kick">Appendix</div>
+    <h2 style="font-size:clamp(32px,4vw,56px)">Operating <span class="g">projections</span></h2>
+    <div class="tw"><table>
+      <thead><tr><th>SAR m</th><th class="r">Year 1</th><th class="r">Year 2</th><th class="r">Year 3</th><th class="r">Year 4</th><th class="r">Year 5</th><th class="r">20-year total</th></tr></thead>
+      <tbody>
+        <tr><td>Gross revenue</td><td class="r">95.7</td><td class="r">113.5</td><td class="r">116.9</td><td class="r">120.4</td><td class="r">124.1</td><td class="r">2,947.1</td></tr>
+        <tr><td>Operating costs</td><td class="r">(20.5)</td><td class="r">(18.7)</td><td class="r">(19.2)</td><td class="r">(19.8)</td><td class="r">(20.4)</td><td class="r">(489.0)</td></tr>
+        <tr><td>Flow base fee</td><td class="r">(9.6)</td><td class="r">(11.4)</td><td class="r">(11.7)</td><td class="r">(12.0)</td><td class="r">(12.4)</td><td class="r">(294.7)</td></tr>
+        <tr class="sub"><td>Property NOI</td><td class="r">65.6</td><td class="r">83.5</td><td class="r">86.0</td><td class="r">88.6</td><td class="r">91.3</td><td class="r">2,163.4</td></tr>
+        <tr><td>CapEx and operating reserves</td><td class="r">(6.1)</td><td class="r">(1.1)</td><td class="r">(1.1)</td><td class="r">(1.2)</td><td class="r">(1.4)</td><td class="r">(29.5)</td></tr>
+        <tr class="sub"><td>Distributable cash</td><td class="r">59.5</td><td class="r">82.4</td><td class="r">84.9</td><td class="r">87.4</td><td class="r">89.9</td><td class="r">2,133.9</td></tr>
+        <tr><td>Priority distribution</td><td class="r">—</td><td class="r">35.0</td><td class="r">70.0</td><td class="r">70.0</td><td class="r">70.0</td><td class="r">1,403.5</td></tr>
+        <tr><td>Landlord share of surplus</td><td class="r">47.6</td><td class="r">37.9</td><td class="r">11.9</td><td class="r">13.9</td><td class="r">15.9</td><td class="r">584.3</td></tr>
+        <tr class="hl"><td>Landlord distributions</td><td class="r">47.6</td><td class="r">72.9</td><td class="r">81.9</td><td class="r">83.9</td><td class="r">85.9</td><td class="r">1,987.8</td></tr>
+      </tbody></table></div>
+    <p class="small" style="margin-top:18px;max-width:1000px">Source: KJ Village management agreement underwriting, version 26-12-06. All financial projections are indicative and subject to verification, due diligence and operating performance. Figures are nominal and undiscounted. Rounded figures may not sum.</p>
+  </div>
+</section>
+
+<footer>Private &amp; confidential · Flow · December 2026 · Film and photography from Flow’s operating Riyadh communities unless marked as KJ Village or a conceptual render.</footer>
+
+<div id="lb"><button class="cl" aria-label="Close" type="button">✕</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const C={esp:'#2A2118',moon:'#F3EDDF',gold:'#E89700',ocean:'#7DADBB',olive:'#767317',soft:'#DCD3C2',muted:'#8A7D6A',grey:'#6B6B6B'};
+const cards=$$('section.card');
+
+/* progress, header, dots */
+const dots=$('#dots');
+cards.forEach(c=>{const a=document.createElement('a');a.href='#'+c.id;a.dataset.t=c.dataset.t||'';dots.appendChild(a)});
+function onScroll(){const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';$('#hdr').classList.toggle('solid',h.scrollTop>60);
+ let idx=0;cards.forEach((c,i)=>{if(c.getBoundingClientRect().top<innerHeight*.5)idx=i});$$('#dots a').forEach((a,i)=>a.classList.toggle('on',i===idx))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* page-by-page navigation */
+let busy=false;
+function curIdx(){let best=0,bd=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.getBoundingClientRect().top);if(d<bd){bd=d;best=i}});return best}
+function go(i){if(i<0||i>=cards.length)return;busy=true;cards[i].scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>busy=false,900)}
+cards.forEach((c,i)=>{if(i===cards.length-1)return;const b=document.createElement('button');b.className='down';b.type='button';b.setAttribute('aria-label','Next page');b.textContent='↓';b.addEventListener('click',()=>go(i+1));c.appendChild(b)});
+addEventListener('wheel',e=>{if($('#lb').classList.contains('open'))return;if(Math.abs(e.deltaY)<4)return;
+ const i=curIdx(),c=cards[i],r=c.getBoundingClientRect(),dn=e.deltaY>0;
+ if(r.height>innerHeight+4){if(dn&&r.bottom>innerHeight+4)return;if(!dn&&r.top<-4)return}
+ e.preventDefault();if(busy)return;go(dn?i+1:i-1)},{passive:false});
+addEventListener('keydown',e=>{if($('#lb').classList.contains('open')){if(e.key==='Escape')lbClose();return}
+ const t=(document.activeElement||{}).tagName;if(t==='INPUT')return;
+ if(['PageDown','ArrowDown'].includes(e.key)||(e.key===' '&&t!=='BUTTON')){e.preventDefault();go(curIdx()+1)}else if(['PageUp','ArrowUp'].includes(e.key)){e.preventDefault();go(curIdx()-1)}});
+
+/* reveal + counters */
+function fmt(v,dec,sep){let s=dec?v.toFixed(dec):Math.round(v).toString();if(sep)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,',');return s}
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.count,dec=+(el.dataset.dec||0),sep=el.dataset.sep;const t0=performance.now();
+ (function f(t){const p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3);el.textContent=fmt(to*e,dec,sep);if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.dataset.count)count(e.target)}}),{threshold:.15});
+$$('.rv,[data-count]').forEach(el=>io.observe(el));
+setTimeout(()=>{$$('.rv').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')})},400);
+
+/* videos play in view */
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!rm){v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
+$$('video').forEach(v=>vio.observe(v));
+
+/* before / after sliders */
+const PAIRS={nj_hall:['Arrival hall','Narjis arrival hall before','Narjis arrival hall after Flow'],nj_lobby:['Lobby','Narjis lobby before','Narjis lobby after Flow'],nj_facade:['Entrance','Narjis entrance before','Narjis entrance after Flow'],nj_walk:['Residential walk','Narjis residential walk before','Narjis residential walk after Flow'],living:['Villa living','The villa living room today','Villa living room, conceptual render'],bed:['Villa bedroom','The villa bedroom today','Villa bedroom, conceptual render'],lobby:['The clubhouse','The reception today','The clubhouse, conceptual render'],cowork:['WorkFlow','The business hub today','WorkFlow, conceptual render'],pool:['Indoor pool','The indoor pool today','Indoor pool, conceptual render'],gym:['Health club','The gym today','Health club, conceptual render']};
+$$('.ba[data-pairs]').forEach(ba=>{
+ const keys=ba.dataset.pairs.split(',');
+ ba.innerHTML='<img class="before" alt=""><img class="after" alt=""><div class="bar"></div><div class="knob">◂ ▸</div><span class="tag lt">'+(ba.dataset.l||'Existing')+'</span><span class="tag gold rt">'+(ba.dataset.r||'Flow Village · concept')+'</span>';
+ const B=ba.querySelector('.before'),A=ba.querySelector('.after'),bar=ba.querySelector('.bar'),kn=ba.querySelector('.knob');
+ function setPos(p){p=Math.max(0,Math.min(100,p));A.style.clipPath=`inset(0 0 0 ${p}%)`;bar.style.left=p+'%';kn.style.left=p+'%'}
+ const tabs=ba.parentElement.querySelector('.batabs');
+ function set(k){const p=k.startsWith('nj_')?'media/'+k:'media/ba_'+k;B.src=p+'_b.jpg';A.src=p+'_a.jpg';B.alt=PAIRS[k][1];A.alt=PAIRS[k][2];setPos(50);if(tabs)[...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k))}
+ if(tabs)keys.forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=PAIRS[k][0];b.dataset.k=k;b.onclick=()=>set(k);tabs.appendChild(b)});
+ set(keys[0]);let drag=false;
+ function mv(e){const r=ba.getBoundingClientRect();const x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;setPos(x/r.width*100)}
+ ba.addEventListener('mousedown',e=>{drag=true;mv(e)});addEventListener('mouseup',()=>drag=false);ba.addEventListener('mousemove',e=>{if(drag)mv(e)});
+ ba.addEventListener('touchstart',e=>{drag=true;mv(e)},{passive:true});ba.addEventListener('touchmove',e=>{if(drag)mv(e)},{passive:true});addEventListener('touchend',()=>drag=false);
+ const ob=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!rm){let t0=performance.now();(function a(t){const p=(t-t0)/1600;if(p>1||drag){setPos(50);return}setPos(50+Math.sin(p*Math.PI*2)*18);requestAnimationFrame(a)})(t0);ob.disconnect()}},{threshold:.5});ob.observe(ba);
+});
+
+/* rents */
+const RENT=[['Studio apartment',108,120000,90000],['One-bedroom apartment',63,150000,138750],['Two-bedroom apartment',92,175000,173333],['Two-bedroom villa',14,225000,null],['Three-bedroom villa',98,360000,249375],['Four-bedroom villa',56,410000,406500],['Five-bedroom villa',4,485000,null]];
+$('#rentrows').innerHTML=RENT.map(r=>{const v=r[3]?(r[2]/r[3]-1):null;const hl=v!==null&&v>.2;const w=r[3]?Math.round(r[3]/485000*100):0,w2=Math.round(r[2]/485000*100);
+ return `<tr class="${hl?'hl':''}"><td>${r[0]}</td><td class="r">${r[1]}</td><td class="r">${r[2].toLocaleString('en-GB')}</td>
+ <td><div style="position:relative;height:8px"><div style="position:absolute;top:1px;height:6px;border-radius:3px;background:#2A2118;width:${w2}%"></div></div></td></tr>`}).join('')+
+ '';
+
+/* landlord income chart */
+const PR=[0,35,70,70,70,73.5,73.5,73.5,73.5,73.5],SU=[47.6,37.9,11.9,13.9,15.9,15.3,17.5,19.8,22.1,24.5],TT=[47.6,72.9,81.9,83.9,85.9,88.8,91.0,93.3,95.6,98.0];
+(function(){const svg=$('#inc');const X=i=>60+i*93,bw=54,Y=v=>380-v*3.3;let g=`<line x1="40" x2="990" y1="380" y2="380" stroke="#2A2118" stroke-opacity=".4"/>`;
+ TT.forEach((t,i)=>{const x=X(i);g+=`<g class="b" data-i="${i}"><rect x="${x}" y="${Y(PR[i])}" width="${bw}" height="${PR[i]*3.3}" fill="#2A2118"/><rect x="${x}" y="${Y(TT[i])}" width="${bw}" height="${SU[i]*3.3}" fill="#767317"/>
+ <text x="${x+bw/2}" y="${Y(t)-10}" text-anchor="middle" font-size="14" fill="${(i===2||i===9)?'#B77700':'#2A2118'}" font-weight="${(i===2||i===9)?500:400}">${t.toFixed(1)}</text><text x="${x+bw/2}" y="404" text-anchor="middle" font-size="12" fill="#6B6B6B">Year ${i+1}</text>
+ <rect x="${x-18}" y="40" width="${bw+36}" height="345" fill="transparent"/></g>`});
+ svg.innerHTML=g;
+ svg.querySelectorAll('g.b').forEach(el=>{el.addEventListener('mousemove',e=>{const i=+el.dataset.i,r=svg.parentElement.getBoundingClientRect();const tp=$('#tip');tp.innerHTML=`<b style="font-weight:500">Year ${i+1}</b><br>Priority distribution ${PR[i].toFixed(1)}<br>Share of surplus ${SU[i].toFixed(1)}<br>Total ${TT[i].toFixed(1)}`;tp.style.left=(e.clientX-r.left+16)+'px';tp.style.top=(e.clientY-r.top-20)+'px';tp.style.opacity=1});el.addEventListener('mouseleave',()=>$('#tip').style.opacity=0)})})();
+
+
+/* case studies */
+(function(){const svg=$('#gr');if(!svg)return;const X=[60,400,520],Y=v=>190-v*1.6;const P=[[0,'Apr 2025','Opened'],[91,'Sep 2026','91% occupied'],[97.5,'Dec 2026','97.5% leased']];
+ let g='';[0,50,100].forEach(v=>g+=`<line x1="50" x2="545" y1="${Y(v)}" y2="${Y(v)}" stroke="#2A2118" stroke-opacity="${v?0.08:0.35}"/><text x="42" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="#6B6B6B">${v}%</text>`);
+ g+=`<path class="gl" d="M${X[0]} ${Y(0)} L${X[1]} ${Y(91)} L${X[2]} ${Y(97.5)}" fill="none" stroke="#E89700" stroke-width="3" stroke-dasharray="6 6"/>`;
+ P.forEach((p,i)=>{g+=`<circle cx="${X[i]}" cy="${Y(p[0])}" r="6" fill="${i?'#E89700':'#2A2118'}"/><text x="${X[i]}" y="212" text-anchor="middle" font-size="11" fill="#6B6B6B">${p[1]}</text><text x="${X[i]+(i==2?-8:i?-10:10)}" y="${Y(p[0])-12}" text-anchor="${i?'end':'start'}" font-size="12" fill="#2A2118">${p[2]}</text>`});
+ g+=`<text x="230" y="${Y(45)}" font-size="11" fill="#8A7D6A" transform="rotate(-14 230 ${Y(45)})">17 months</text>`;
+ svg.innerHTML=g})();
+(function(){const el=$('#rp');if(!el)return;const D=[['Olaya',1507,1],['Granada',1203,0],['Narjis East',925,0]];
+ el.innerHTML=D.map(d=>`<div class="row ${d[2]?'top':''}"><span>${d[0]}</span><div class="bar"><i data-w="${(d[1]/1507*100).toFixed(1)}"></i></div><span class="v">${d[1].toLocaleString('en-GB')}</span></div>`).join('');
+ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%');o.disconnect()}},{threshold:.3}).observe(el)})();
+
+/* lightbox (unused images safe) */
+function lbClose(){$('#lb').classList.remove('open');document.body.style.overflow=''}
+$('#lb .cl').onclick=lbClose;$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')lbClose()});
+}
+</script>
+
+</body>
+</html>
